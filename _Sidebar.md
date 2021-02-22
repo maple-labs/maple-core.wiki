@@ -14,7 +14,7 @@
 - [Liquidity Mining](https://github.com/balancer-labs/docs/blob/master/summary.md)
 
 # Smart Contracts
-- [FundsDistributionToken (FDT)](https://github.com/maple-labs/maple-core/wiki/FundsDistributionToken-(FDT))
+- [FundsDistributionToken (FDT) **](https://github.com/maple-labs/maple-core/wiki/FundsDistributionToken-(FDT))
 - [PoolFDT](https://github.com/balancer-labs/docs/blob/master/summary.md)
 - [Pool](https://github.com/balancer-labs/docs/blob/master/summary.md)
 - [Loan](https://github.com/balancer-labs/docs/blob/master/summary.md)
