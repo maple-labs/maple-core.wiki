@@ -25,8 +25,9 @@ ERC-2222 functionality works in the following way:
 - Whenever a user claims rewards, `withdrawFunds()` gets called and their withdrawnFunds gets updated according to this equation:
 
     ```
-    claimableFunds
-    `withdrawnFunds[msg.sender] = withdrawnFunds[msg.sender] + (pointsPerShare * tokenBal + pointsCorrection - withdrawnFunds[msg.sender])`
+    claimableFunds = pointsPerShare * tokenBal + pointsCorrection - withdrawnFunds[msg.sender]
+    withdrawnFunds[msg.sender] = withdrawnFunds[msg.sender] + claimableFunds
+    ```
 
 This functionality accomplishes the following things:
 - Users can only earn funds that have been generated **after they have obtained their FDT balance.**
