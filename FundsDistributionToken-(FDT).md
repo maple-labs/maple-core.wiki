@@ -22,3 +22,8 @@ ERC-2222 functionality works in the following way:
 
     `pointsPerShare = pointsPerShare + newlyAddedFunds / totalSupply`
 
+This functionality accomplishes the following things:
+- Users can only earn funds that have been generated **after they have obtained their FDT balance.**
+- Users earn funds at a rate that is equal to their equity in the contract at any given time, and can fluctuate.
+- Users can transfer FDTs and still claim past earnings, but cannot claim future earnings.
+
