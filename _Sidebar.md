@@ -1,10 +1,23 @@
-# Getting Started
-
+# Protocol
+- [Background](https://github.com/balancer-labs/docs/blob/master/summary.md)
 - [Use Cases](https://github.com/balancer-labs/docs/blob/master/summary.md)
 - [FAQ](https://github.com/balancer-labs/docs/blob/master/summary.md)
+- [Glossary](https://github.com/balancer-labs/docs/blob/master/summary.md)
+- [Smart Contract Architecture](https://github.com/balancer-labs/docs/blob/master/summary.md)
+- [Security](https://github.com/balancer-labs/docs/blob/master/summary.md)
 
 # Core Concepts
-### Protocol
-- [Background](https://github.com/balancer-labs/docs/blob/master/summary.md)
-- [Glossary](https://github.com/balancer-labs/docs/blob/master/summary.md)
-- [Pool Lifecycle](https://github.com/balancer-labs/docs/blob/master/summary.md)
+- [Liquidity Pools](https://github.com/balancer-labs/docs/blob/master/summary.md)
+- [Loans](https://github.com/balancer-labs/docs/blob/master/summary.md)
+- [Staking](https://github.com/balancer-labs/docs/blob/master/summary.md)
+- [MPL Token](https://github.com/balancer-labs/docs/blob/master/summary.md)
+- [Liquidity Mining](https://github.com/balancer-labs/docs/blob/master/summary.md)
+
+# Smart Contracts
+- [FundsDistributionToken (FDT)](https://github.com/balancer-labs/docs/blob/master/summary.md)
+- [PoolFDT](https://github.com/balancer-labs/docs/blob/master/summary.md)
+- [Pool](https://github.com/balancer-labs/docs/blob/master/summary.md)
+- [Loan](https://github.com/balancer-labs/docs/blob/master/summary.md)
+- [MapleGlobals](https://github.com/balancer-labs/docs/blob/master/summary.md)
+- [MapleTreasury](https://github.com/balancer-labs/docs/blob/master/summary.md)
+- [StakingRewards](https://github.com/balancer-labs/docs/blob/master/summary.md)
