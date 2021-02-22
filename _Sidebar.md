@@ -3,7 +3,7 @@
 - [Use Cases](https://github.com/balancer-labs/docs/blob/master/summary.md)
 - [FAQ](https://github.com/balancer-labs/docs/blob/master/summary.md)
 - [Glossary](https://github.com/balancer-labs/docs/blob/master/summary.md)
-- [Smart Contract Architecture](https://github.com/balancer-labs/docs/blob/master/summary.md)
+- [Smart Contract Architecture **](https://github.com/maple-labs/maple-core/wiki/Smart-Contract-Architecture)
 - [Security](https://github.com/balancer-labs/docs/blob/master/summary.md)
 
 # Core Concepts
