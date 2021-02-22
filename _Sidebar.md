@@ -20,4 +20,4 @@
 - [Loan](https://github.com/balancer-labs/docs/blob/master/summary.md)
 - [MapleGlobals](https://github.com/balancer-labs/docs/blob/master/summary.md)
 - [MapleTreasury](https://github.com/balancer-labs/docs/blob/master/summary.md)
-- [StakingRewards](https://github.com/balancer-labs/docs/blob/master/summary.md)
+- [StakingRewards **](https://github.com/maple-labs/maple-core/wiki/StakingRewards)
