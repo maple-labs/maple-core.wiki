@@ -16,8 +16,8 @@
 # Smart Contracts
 - [FundsDistributionToken (FDT) **](https://github.com/maple-labs/maple-core/wiki/FundsDistributionToken-(FDT))
 - [PoolFDT **](https://github.com/maple-labs/maple-core/wiki/PoolFDT)
-- [Pool](https://github.com/balancer-labs/docs/blob/master/summary.md)
 - [Loan](https://github.com/balancer-labs/docs/blob/master/summary.md)
+- [Pool](https://github.com/balancer-labs/docs/blob/master/summary.md)
 - [MapleGlobals](https://github.com/balancer-labs/docs/blob/master/summary.md)
 - [MapleTreasury](https://github.com/balancer-labs/docs/blob/master/summary.md)
 - [StakingRewards **](https://github.com/maple-labs/maple-core/wiki/StakingRewards)
