@@ -7,7 +7,7 @@
 - [Security](https://github.com/balancer-labs/docs/blob/master/summary.md)
 
 # Core Concepts
-- [Liquidity Pools](https://github.com/balancer-labs/docs/blob/master/summary.md)
+- [Liquidity Pools **](https://github.com/maple-labs/maple-core/wiki/Liquidity-Pools)
 - [Loans](https://github.com/balancer-labs/docs/blob/master/summary.md)
 - [Staking](https://github.com/balancer-labs/docs/blob/master/summary.md)
 - [MPL Token](https://github.com/balancer-labs/docs/blob/master/summary.md)
