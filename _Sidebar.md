@@ -14,7 +14,7 @@
 - [Liquidity Mining](https://github.com/balancer-labs/docs/blob/master/summary.md)
 
 # Smart Contracts
-- [End-to-End Process Flow Diagrams **](https://github.com/maple-labs/maple-core/wiki/End-to-End-Process-Flow-Diagrams-(WIP))
+- [End-to-End Process Flow Diagrams **](https://github.com/maple-labs/maple-core/wiki/End-to-End-Process-Flow-Diagrams)
 - [FundsDistributionToken (FDT) **](https://github.com/maple-labs/maple-core/wiki/FundsDistributionToken-(FDT))
 - [PoolFDT **](https://github.com/maple-labs/maple-core/wiki/PoolFDT)
 - [LP Withdrawals **](https://github.com/maple-labs/maple-core/wiki/LP-Withdrawals)
