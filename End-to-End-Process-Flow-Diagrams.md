@@ -2,13 +2,13 @@ This page contains links to various diagrams that outline the end-to-end flows f
 
 ## Interest Payment
 The following diagram outlines the process of:
-* An LP adding liquidity to a Pool
-* A Loan getting created
-* The Pool funding the Loan
-* The Loan drawing down funds
-* The Pool claiming fees and excess funds
-* The Loan paying interest
-* The Pool claiming interest 
-* The LP claiming earned interest from the Pool
+1. An LP adding liquidity to a Pool
+2. A Loan getting created
+3. The Pool funding the Loan
+4. The Loan drawing down funds
+5. The Pool claiming fees and excess funds
+6. The Loan paying interest
+7. The Pool claiming interest 
+8. The LP claiming earned interest from the Pool
 
 [Link to high-res diagram](https://user-images.githubusercontent.com/44272939/108921175-f60da180-7603-11eb-9104-e97afce1b10b.png)
