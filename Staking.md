@@ -1,0 +1,5 @@
+Staking is done in the Maple protocol to insure Liquidity Providers against losses that could be sustained by Loan defaults. Staking is performed by more savvy DeFi users who would like to earn a higher yield, but with some more risk. 
+
+In order to stake, users must add liquidity to the MPL-USDC 50-50 Balancer Pool to mint Balancer Pool Tokens (BPTs), or can buy these BPTs directly. Every Pool in Maple has a corresponding `StakeLocker` that it uses for its staking functionality. Once some BPTs are staked in the `StakeLocker`, StakeLocker Funds Distribution Tokens (FDTs) are minted and given to the Staker. These FDTs are used to claim all future interest that is earned by the StakeLocker corresponding to that Pool, since Pools reward their StakeLockers with a portion of the revenue generated in compensation for taking more risk.
+
+When a default occurs in 
