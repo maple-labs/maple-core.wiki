@@ -20,5 +20,5 @@ The following diagram outlines the process of:
 3. The Pool funding the Loan
 4. The Loan drawing down funds
 5. The Pool claiming fees and excess funds
-6. The Loan getting a liquidation triggered by the Pool Delegate since no payment was made during the grace period
+6. The Loan getting a liquidation triggered by the Pool Delegate since no payment was made and the grace period has passed
 7. The Pool claiming the liquidated amount and covering the shortfall by burning BPTs
