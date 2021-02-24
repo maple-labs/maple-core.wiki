@@ -10,9 +10,20 @@ MapleGlobals governs the following parameters:
 * `extendedGracePeriod`     
 * `maxSwapSlippage` 
 * `defaultUniswapPath` 
-* Loan Asset whitelisting
-* Collateral Asset whitelisting
-* Payment Calculator whitelisting
-* PoolDelegate whitelisting
-* PoolDelegate whitelisting
+* `governor` 
+* `mapleTreasury` 
 * Oracles for each asset
+
+Whitelisting for:
+* Loan Assets
+* Collateral Assets
+* Payment Calculators
+* Pool Delegates
+* Pool Factories
+* Loan Factories
+* CollateralLocker Factories
+* FundingLocker Factories
+* DebtLocker Factories
+* LiquidityLocker Factories
+* StakeLocker Factories
+
