@@ -7,7 +7,7 @@
 - [Security](https://github.com/balancer-labs/docs/blob/master/summary.md)
 
 # Core Concepts
-- [Liquidity Pools **](https://github.com/maple-labs/maple-core/wiki/Liquidity-Pools)
+- [Pools **](https://github.com/maple-labs/maple-core/wiki/Liquidity-Pools)
 - [Loans **](https://github.com/maple-labs/maple-core/wiki/Loans)
 - [Staking (WIP)](https://github.com/maple-labs/maple-core/wiki/Staking)
 - [MPL Token](https://github.com/balancer-labs/docs/blob/master/summary.md)
@@ -18,7 +18,7 @@
 - [PoolFDT **](https://github.com/maple-labs/maple-core/wiki/PoolFDT)
 - [LP Withdrawals **](https://github.com/maple-labs/maple-core/wiki/LP-Withdrawals)
 - [Staker Withdrawals **](https://github.com/maple-labs/maple-core/wiki/Staker-Withdrawals)
-- [Pool](https://github.com/balancer-labs/docs/blob/master/summary.md)
+- [Pool Accounting (WIP)](https://github.com/maple-labs/maple-core/wiki/Pool-Accounting)
 - [MapleGlobals **](https://github.com/maple-labs/maple-core/wiki/MapleGlobals)
 - [MapleTreasury **](https://github.com/maple-labs/maple-core/wiki/MapleTreasury)
 - [StakingRewards **](https://github.com/maple-labs/maple-core/wiki/StakingRewards)
