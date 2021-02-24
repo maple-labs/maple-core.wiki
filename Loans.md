@@ -31,5 +31,19 @@ Once the requested amount of funds have been raised for a given Loan, the Borrow
 * The drawdown amount minus fees is transferred to the Borrower.
 * Any excess funds from lenders that were not drawn down are sent from the `FundingLocker` to the `Loan`, to be claimed by lenders.
 
+## Loan Payments
+Currently the Maple protocol is only supporting interest-only loan structures, where interest is paid in constant amounts at regular intervals, and principal is returned on the last payment. 
 
+There are three payment calculators that are used in Maple:
+* `RepaymentCalc`: Calculates due interest, and principal if it's the last payment.
+* `LateFeeCalc`: Calculates late fees as a flat percentage of interest calculated by the `RepaymentCalc`.
+* `PremiumCalc`: Calculates a flat interest amount against the total principal when entire remaining Loan amount is paid back at once.
+
+In order to make payments on Loans, borrowers can choose to either call `makePayment` or `makeFullPayment`. `makeFullPayment` pays the remaining balance of the loan in one transaction including principal, using the `PremiumCalc` to calculate the amount of interest that should be paid. `makePayment` uses `RepaymentCalc` and `LateFeeCalc` if necessary to calculate the amount of interest that should be paid. 
+
+Payments in Maple are time-based, meaning that Borrowers will have different outcomes if they wait for different amounts of time to make a payment. The diagram below outlines the four scenarios Borrowers can face when making payments at different time intervals.
+
+![](https://user-images.githubusercontent.com/44272939/108933658-87d3d980-7619-11eb-8c4b-20ecf65c4f44.png)
+
+## Liquidations
 
