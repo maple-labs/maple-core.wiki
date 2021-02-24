@@ -25,7 +25,11 @@ where `principalPenalty` is a configureable percentage of the principal to deduc
 
 It is important to note that the interest is still withdrawn no matter what in order to maintain proper FDT accounting, so the interest portion of the penalty is used to cancel that amount out.
 
-In an example where the principal penalty is 5%, a user could make a large deposit of $1m and call `claim()` which would allow them to claim a large portion of interest (10k in this example). With a delay of 5 days, this function would function as follows:
+In an example where the principal penalty is 5%, a user could make a large deposit of $1m and call `claim()` which would allow them to claim a large portion of interest (10k in this example). With a delay of 5 days, the profits earned by the LP are shown with the following function:
+
+![](https://user-images.githubusercontent.com/44272939/109069234-f3bc4d80-76be-11eb-8ffe-199540368cd5.png)
+
+On Day 0, they are netting -50k of profit, between Day 1 and Day 2, they break even, and then after Day 5 they have a flat profit of 100k, since the penalty becomes zero after the delay has passed. Some calculations are shown below to further demonstrate this.
 
 ```
 amount = 100k + 1m * 0.05
