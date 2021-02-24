@@ -1,8 +1,10 @@
 Due to the fact that the interest earned by the Maple protocol is earned in discrete large payments of interest rather that steady streams of income, it is important to prevent any possibility for malicious LPs to exploit the interest distribution mechanism in Pools.
 
 To combat this, the Maple protocol has two mechanisms:
-* Pool Lockup Period
-* Withdraw Penalty
+* [Pool Lockup Period](https://github.com/maple-labs/maple-core/wiki/LP-Withdrawals#pool-lockup-period)
+* [Withdraw Penalty](https://github.com/maple-labs/maple-core/wiki/LP-Withdrawals#withdraw-penalty)
+
+To facilitate these time based calculations and allow for multiple deposits over time by a given LP, an [Effective Deposit Date](https://github.com/maple-labs/maple-core/wiki/LP-Withdrawals#effective-deposit-date) must be used.
 
 ## Pool Lockup Period
 The Pool Lockup Period is a simple lockup period condition that specifies that if a user hasn't waited a specified period of time after deposit, they cannot withdraw. An example of this is a user who deposits on day 0. That user will not be able to withdraw any funds until day 90 if the lockup period for that Pool is 90 days.
