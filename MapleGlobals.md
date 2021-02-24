@@ -16,7 +16,7 @@ MapleGlobals governs the following parameters:
 * `mapleTreasury` 
 * Oracles for each asset
 
-Whitelisting for:
+MapleGlobals also governs whitelisting for:
 * Loan Assets
 * Collateral Assets
 * Payment Calculators
