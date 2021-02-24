@@ -9,7 +9,7 @@
 # Core Concepts
 - [Liquidity Pools **](https://github.com/maple-labs/maple-core/wiki/Liquidity-Pools)
 - [Loans **](https://github.com/maple-labs/maple-core/wiki/Loans)
-- [Staking](https://github.com/balancer-labs/docs/blob/master/summary.md)
+- [Staking (WIP)](https://github.com/maple-labs/maple-core/wiki/Staking)
 - [MPL Token](https://github.com/balancer-labs/docs/blob/master/summary.md)
 - [Liquidity Mining](https://github.com/balancer-labs/docs/blob/master/summary.md)
 
