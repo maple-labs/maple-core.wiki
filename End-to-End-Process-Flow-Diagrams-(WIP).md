@@ -22,3 +22,5 @@ The following diagram outlines the process of:
 5. The Pool claiming fees and excess funds
 6. The Loan getting a liquidation triggered by the Pool Delegate since no payment was made and the grace period has passed
 7. The Pool claiming the liquidated amount and covering the shortfall by burning BPTs
+
+[Link to high-res diagram](https://user-images.githubusercontent.com/44272939/109058997-b1d8da80-76b1-11eb-803b-0d559d4870e1.png)
