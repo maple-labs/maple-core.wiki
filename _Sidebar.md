@@ -17,7 +17,7 @@
 - [FundsDistributionToken (FDT) **](https://github.com/maple-labs/maple-core/wiki/FundsDistributionToken-(FDT))
 - [PoolFDT **](https://github.com/maple-labs/maple-core/wiki/PoolFDT)
 - [LP Withdrawals **](https://github.com/maple-labs/maple-core/wiki/LP-Withdrawals)
-- [Staker Withdrawals (WIP)](https://github.com/maple-labs/maple-core/wiki/Staker-Withdrawals)
+- [Staker Withdrawals **](https://github.com/maple-labs/maple-core/wiki/Staker-Withdrawals)
 - [Pool](https://github.com/balancer-labs/docs/blob/master/summary.md)
 - [MapleGlobals **](https://github.com/maple-labs/maple-core/wiki/MapleGlobals)
 - [MapleTreasury **](https://github.com/maple-labs/maple-core/wiki/MapleTreasury)
