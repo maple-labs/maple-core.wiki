@@ -67,3 +67,5 @@ profit  = 100k
 
 After Day 5, penalty is always zero
 ```
+
+## Effective Deposit Date
