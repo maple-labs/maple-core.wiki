@@ -26,40 +26,30 @@ It is important to note that the interest is still withdrawn no matter what in o
 In an example where the principal penalty is 5%, a user could make a large deposit of $1m and call `claim()` which would allow them to claim a large portion of interest (10k in this example). With a delay of 5 days, this function would function as follows:
 
 ```
-Day 0:
-
 amount = 100k + 1m * 0.05
 amount = 150k
+
+Day 0:
 penalty = 150k - (0/5 days) * 150k
 penalty = 150k (they would net a loss of 50k, since the 100k of interest is still withdrawn)
 
 Day 1:
-amount = 100k + 1m * 0.05
-amount = 150k
 penalty = 150k - (1 days/5 days) * 150k
 penalty = 120k (they would net a loss of 20k, since the 100k of interest is still withdrawn)
 
 Day 2:
-amount = 100k + 1m * 0.05
-amount = 150k
 penalty = 150k - (2 days/5 days) * 150k
 penalty = 90k (they would net a gain of 10k, since the 100k of interest is still withdrawn)
 
 Day 3:
-amount = 100k + 1m * 0.05
-amount = 150k
 penalty = 150k - (3 days/5 days) * 150k
 penalty = 60k (they would net a gain of 40k, since the 100k of interest is still withdrawn)
 
 Day 4:
-amount = 100k + 1m * 0.05
-amount = 150k
 penalty = 150k - (4 days/5 days) * 150k
 penalty = 30k (they would net a gain of 70k, since the 100k of interest is still withdrawn)
 
 Day 5:
-amount = 100k + 1m * 0.05
-amount = 150k
 penalty = 150k - (5 days/5 days) * 150k
 penalty = 0 (they would net a gain of 100k, since the 100k of interest is still withdrawn)
 
