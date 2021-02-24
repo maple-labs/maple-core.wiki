@@ -8,6 +8,7 @@ The amount of BPTs that a Staker can unstake is a linear time-based equation tha
 `unstakeableBalance = ((block.timestamp - stakeDate)/unstakeDelay) * stakedBalance`
 
 The figure below shows the unstakeable balance of a staker over time that has staked on Day 1 given a 10 day `unstakeDelay`. It can be seen that on Day 1, their unstakeable balance is zero, on Day 11 (10 days later), their unstakeable balance is 100 BPTs.
+
 ![](https://user-images.githubusercontent.com/44272939/109077411-143dd500-76ca-11eb-9160-6500f1073c1d.png)
 
 ## Effective Stake Date
