@@ -12,3 +12,13 @@ The following diagram outlines the process of:
 8. The LP claiming earned interest from the Pool
 
 [Link to high-res diagram](https://user-images.githubusercontent.com/44272939/108921175-f60da180-7603-11eb-9104-e97afce1b10b.png)
+
+## Liquidation
+The following diagram outlines the process of:
+1. An LP adding liquidity to a Pool
+2. A Loan getting created
+3. The Pool funding the Loan
+4. The Loan drawing down funds
+5. The Pool claiming fees and excess funds
+6. The Loan getting a liquidation triggered by the Pool Delegate since no payment was made during the grace period
+7. The Pool claiming the liquidated amount and covering the shortfall by burning BPTs
