@@ -31,27 +31,39 @@ amount = 150k
 
 Day 0:
 penalty = 150k - (0/5 days) * 150k
-penalty = 150k (they would net a loss of 50k, since the 100k of interest is still withdrawn)
+penalty = 150k 
+profit  = 100k - 150k
+profit  = -50k
 
 Day 1:
 penalty = 150k - (1 days/5 days) * 150k
-penalty = 120k (they would net a loss of 20k, since the 100k of interest is still withdrawn)
+penalty = 120k
+profit  = 100k - 120k
+profit  = -20k
 
 Day 2:
 penalty = 150k - (2 days/5 days) * 150k
-penalty = 90k (they would net a gain of 10k, since the 100k of interest is still withdrawn)
+penalty = 90k
+profit  = 100k - 90k
+profit  = 10k
 
 Day 3:
 penalty = 150k - (3 days/5 days) * 150k
-penalty = 60k (they would net a gain of 40k, since the 100k of interest is still withdrawn)
+penalty = 60k
+profit  = 100k - 60k
+profit  = 40k
 
 Day 4:
 penalty = 150k - (4 days/5 days) * 150k
-penalty = 30k (they would net a gain of 70k, since the 100k of interest is still withdrawn)
+penalty = 30k
+profit  = 100k - 30k
+profit  = 70k
 
 Day 5:
 penalty = 150k - (5 days/5 days) * 150k
-penalty = 0 (they would net a gain of 100k, since the 100k of interest is still withdrawn)
+penalty = 0
+profit  = 100k - 0
+profit  = 100k
 
 After Day 5, penalty is always zero
 ```
