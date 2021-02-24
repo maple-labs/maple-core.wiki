@@ -75,3 +75,10 @@ After Day 5, penalty is always zero
 ```
 
 ## Effective Deposit Date
+In order to properly account for the scenario of a given LP depositing multiple times in a given Pool over time, an effective deposit date must be used. This timestamp value is a weighted representation of the effective single deposit date of the user based on their deposit amounts. This value is determined using the following equation:
+
+`depositDate = existingDepositDate + (block.timestamp - existingDepositDate) * (depositAmount/(currentDeposit + depositAmount))`
+
+As a user deposits a larger amount compared to their existing balance, the effective deposit date asymptotically approaches the current timestamp. The figure below shows a scenario where a user has an existing deposit of 100 USDC deposited on Day 1. The line represents their effective deposit dates for different deposit amounts on Day 10. It can be seen that as the amounts get larger, the effective deposit date approaches Day 10.
+
+![](https://user-images.githubusercontent.com/44272939/109070399-7396e780-76c0-11eb-852e-664b9903467d.png)
