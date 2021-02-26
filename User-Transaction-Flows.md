@@ -41,6 +41,7 @@ poolFactory.createPool(
 ));
 ```
 NOTE: Once a Pool is created, it is in the `Initialized` state, meaning that it has been deployed successfully, but is not yet operational. 
+
 2. Add liquidity to the Balancer pool, obtaining BPTs. Here is a [link](https://docs.balancer.finance/api/api#joinpool) to the Balancer docs for how to perform this action.
 3. Approve the StakeLocker to spend the BPTs
 4. Get the minimum stake amount required from `(,,, uint256 minStake,) = pool.getInitialStakeRequirements();`
