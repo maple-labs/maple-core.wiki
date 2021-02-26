@@ -2,7 +2,6 @@
   <img src="https://www.maple.finance/static/logo-52b94a65fa2c9a7c9ede3cb978b2408f.png" />
 </p>
 
-# Table of Contents
 ## Protocol
 - [Background **](https://github.com/balancer-labs/docs/blob/master/summary.md)
 - [Use Cases **](https://github.com/balancer-labs/docs/blob/master/summary.md)
