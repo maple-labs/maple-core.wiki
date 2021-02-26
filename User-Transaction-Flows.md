@@ -108,5 +108,3 @@ This would create a Loan with:
 * 1000 USDC requested amount
 * 20% collateralized with WETH
 * 7 day funding period, after which lenders can withdraw their funds if they were not drawn down
-
-## Pool Delegate - Funding a Loan
