@@ -11,7 +11,7 @@
 - [Pools](https://github.com/maple-labs/maple-core/wiki/Liquidity-Pools)
 - [Loans](https://github.com/maple-labs/maple-core/wiki/Loans)
 - [Staking](https://github.com/maple-labs/maple-core/wiki/Staking)
-- [MPL Token **](https://github.com/maple-labs/maple-core/wiki/MPL-Token)
+- [MPL Token (WIP)](https://github.com/maple-labs/maple-core/wiki/MPL-Token)
 - [Lockers](https://github.com/maple-labs/maple-core/wiki/Lockers)
 
 # Smart Contracts
