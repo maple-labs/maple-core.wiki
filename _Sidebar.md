@@ -14,7 +14,7 @@
 - [MPL Token **](https://github.com/balancer-labs/docs/blob/master/summary.md)
 
 # Smart Contracts
-- [User Transaction Flows (WIP)](https://github.com/maple-labs/maple-core/wiki/End-to-End-Process-Flow-Diagrams)
+- [User Transaction Flows (WIP)](https://github.com/maple-labs/maple-core/wiki/User-Transaction-Flows)
 - [End-to-End Process Flow Diagrams](https://github.com/maple-labs/maple-core/wiki/End-to-End-Process-Flow-Diagrams)
 - [FundsDistributionToken (FDT)](https://github.com/maple-labs/maple-core/wiki/FundsDistributionToken-(FDT))
 - [PoolFDT](https://github.com/maple-labs/maple-core/wiki/PoolFDT)
