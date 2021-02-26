@@ -15,7 +15,8 @@
 - [Lockers **](https://github.com/maple-labs/maple-core/wiki/Loans)
 
 # Smart Contracts
-- [Pool and Loan Deployment Pre-Requisites](https://github.com/maple-labs/maple-core/wiki/User-Transaction-Flows)
+- [Pool Creation](https://github.com/maple-labs/maple-core/wiki/Pool-Creation)
+- [Loan Creation](https://github.com/maple-labs/maple-core/wiki/Loan-Creation)
 - [End-to-End Process Flow Diagrams](https://github.com/maple-labs/maple-core/wiki/End-to-End-Process-Flow-Diagrams)
 - [FundsDistributionToken (FDT)](https://github.com/maple-labs/maple-core/wiki/FundsDistributionToken-(FDT))
 - [PoolFDT](https://github.com/maple-labs/maple-core/wiki/PoolFDT)
