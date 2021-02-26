@@ -12,7 +12,7 @@
 - [Loans](https://github.com/maple-labs/maple-core/wiki/Loans)
 - [Staking](https://github.com/maple-labs/maple-core/wiki/Staking)
 - [MPL Token **](https://github.com/balancer-labs/docs/blob/master/summary.md)
-- [Lockers **](https://github.com/maple-labs/maple-core/wiki/Loans)
+- [Lockers](https://github.com/maple-labs/maple-core/wiki/Lockers)
 
 # Smart Contracts
 - [Pool Creation](https://github.com/maple-labs/maple-core/wiki/Pool-Creation)
