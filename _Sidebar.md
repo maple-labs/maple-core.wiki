@@ -19,7 +19,7 @@
 - [PoolFDT](https://github.com/maple-labs/maple-core/wiki/PoolFDT)
 - [LP Withdrawals](https://github.com/maple-labs/maple-core/wiki/LP-Withdrawals)
 - [Staker Withdrawals](https://github.com/maple-labs/maple-core/wiki/Staker-Withdrawals)
-- [Pool Accounting (WIP)](https://github.com/maple-labs/maple-core/wiki/Pool-Accounting)
+- [Pool Accounting](https://github.com/maple-labs/maple-core/wiki/Pool-Accounting)
 - [MapleGlobals](https://github.com/maple-labs/maple-core/wiki/MapleGlobals)
 - [MapleTreasury](https://github.com/maple-labs/maple-core/wiki/MapleTreasury)
 - [StakingRewards](https://github.com/maple-labs/maple-core/wiki/StakingRewards)
