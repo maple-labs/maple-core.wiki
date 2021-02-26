@@ -12,6 +12,7 @@
 - [Loans](https://github.com/maple-labs/maple-core/wiki/Loans)
 - [Staking (WIP)](https://github.com/maple-labs/maple-core/wiki/Staking)
 - [MPL Token **](https://github.com/balancer-labs/docs/blob/master/summary.md)
+- [Lockers](https://github.com/maple-labs/maple-core/wiki/Loans)
 
 # Smart Contracts
 - [User Transaction Flows (WIP)](https://github.com/maple-labs/maple-core/wiki/User-Transaction-Flows)
