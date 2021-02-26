@@ -13,7 +13,7 @@ The right side of the equation represents the accounting used to account for LP 
 * `interestSum` is the sum of all interest that has been claimed by the Pool since instantiation
 * `bptShortfall` is the sum of all losses incurred by the Pool since instantiation. This value is only incremented when a Loan defaults, the maximum of BPTs have been burned, and there is still a shortfall. This concept is covered in more depth on this [page](https://github.com/maple-labs/maple-core/wiki/PoolFDT)
 
-Below is an example of how this accounting works for interest payments:
+Below is an example of how this accounting works for interest payments and BPT shortfalls:
 
 ```
 /**********************************************************/
