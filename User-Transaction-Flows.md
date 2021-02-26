@@ -37,7 +37,7 @@ poolFactory.createPool(
     address(llFactory),
     500,
     100,
-    MAX_UINT
+    100_000_000 * 10 ** 6
 ));
 ```
 
