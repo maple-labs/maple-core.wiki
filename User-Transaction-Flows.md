@@ -101,7 +101,7 @@ address[3] memory calcs = [address(repaymentCalc), address(lateFeeCalc), address
 Loan loan = loanFactory.createLoan(address(loanFactory), USDC, WETH, address(flFactory), address(clFactory), specs, calcs);
 ```
 
-This would create a loan with:
+This would create a Loan with:
 * 5% APR
 * 180 day term length
 * 30 day interest payment intervals
