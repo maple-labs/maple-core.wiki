@@ -16,7 +16,9 @@ The right side of the equation represents the accounting used to account for LP 
 Below is an example of how this accounting works for interest payments:
 
 ```
---- Starting State (LPs have added 1000 USDC of funds) ---
+/**********************************************************/
+/*** Starting State (LPs have added 1000 USDC of funds) ***/
+/**********************************************************/
 
 liquidityLockerBal = 1000
 principalOut       = 0
@@ -27,7 +29,9 @@ bptShortfall   = 0
 
 Invariant: 1000 + 0 = 1000 + 0 - 0 
 
---- Pool Funds a Loan for 500 USDC ---
+/**************************************/
+/*** Pool Funds a Loan for 500 USDC ***/
+/**************************************/
 
 liquidityLockerBal = 500
 principalOut       = 500
@@ -38,7 +42,9 @@ bptShortfall   = 0
 
 Invariant: 500 + 500 = 1000 + 0 - 0 
 
---- Borrower Makes an Interest Payment of 50 USDC ---
+/*****************************************************/
+/*** Borrower Makes an Interest Payment of 50 USDC ***/
+/*****************************************************/
 
 liquidityLockerBal = 550
 principalOut       = 500
@@ -49,10 +55,12 @@ bptShortfall   = 0
 
 Invariant: 550 + 500 = 1000 + 50 - 0 
 
---- Borrower Gets Liquidated            ---
---- 100 USDC is recovered               ---
---- 200 USDC of BPTs are burned         ---
---- 200 USDC of losses are moved to LPs ---
+/*******************************************/
+/*** Borrower Gets Liquidated            ***/
+/*** 100 USDC is recovered               ***/
+/*** 200 USDC of BPTs are burned         ***/
+/*** 200 USDC of losses are moved to LPs ***/
+/*******************************************/
 
 liquidityLockerBal = 550 + 100 + 200
                    = 850
