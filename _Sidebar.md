@@ -13,6 +13,7 @@
 - [Staking](https://github.com/maple-labs/maple-core/wiki/Staking)
 - [MPL Token](https://github.com/maple-labs/maple-core/wiki/MPL-Token)
 - [Lockers](https://github.com/maple-labs/maple-core/wiki/Lockers)
+- [Oracles](https://github.com/maple-labs/maple-core/wiki/Security)
 
 # Smart Contracts
 - [Pool Creation](https://github.com/maple-labs/maple-core/wiki/Pool-Creation)
