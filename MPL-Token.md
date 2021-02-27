@@ -4,4 +4,4 @@ The MPL token is used in the 50-50 MPL-USDC Balancer pool created during the pro
 
 The MPL token collects revenues periodically from the Treasury, at the discretion of the Governor. Funds are gathered in the MapleTreasury, converted to the fundsToken of the MPL token FDT, and sent to the MPL token contract. This is covered in more detail on this [page](https://github.com/maple-labs/maple-core/wiki/MapleTreasury).
 
-When MPL tokens are added as liquidity to the Balancer 
+When MPL tokens are added as liquidity to the Balancer pool, the Balancer pool is the owner of those tokens, which are accruing USDC interest. To account for this, an additional function was added to the FDT contract `withdrawFundsOnBehalf`. This claims USDC, which adds it to the USDC supply of the Balancer, which increases the implied value of the MPL token.
