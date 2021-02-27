@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="https://www.maple.finance/static/logo-52b94a65fa2c9a7c9ede3cb978b2408f.png" />
-</p>
-
 # Protocol
 - [Background **](https://github.com/balancer-labs/docs/blob/master/summary.md)
 - [Protocol Actors](https://github.com/maple-labs/maple-core/wiki/Protocol-Actors)
