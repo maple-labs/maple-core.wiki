@@ -12,7 +12,15 @@ After audits are conducted and all necessary changes have been made to the smart
 ## Smart Contract Monitoring System
 Once all smart contracts are deployed to mainnet, a smart contract monitoring system will be used to immediately identify any suspicious/malicious behaviour against the protocol. The team is still evaluating which product to use for this, but [Tenderly](https://tenderly.co/) will probably be used.
 
+## Chainlink Oracle Wrapper
+In the event of an oracle outage, all transactions requesting asset prices will be reverted. This behaviour will immediately be reported through the smart contract monitoring tool. To address the issue, the Security Multisig can temporarily provide a manual override on the oracle price for a given asset.
+
 ## Security Multisig
+In the event of a protocol exploit, two multisigs are available to use. The first is the security multisig, which has the following capabilities (outside of oracles):
+* Pause `Loan.fundLoan()` - prevents new capital from entering Loans (only if Borrower grants permission to the multisig in advance)
+* Pause `Pool.setLiquidityCap()` - prevents new capital from entering Pools (only if Pool Delegate grants permission to the multisig in advance)
+* Pause `StakeLocker.stake()` - prevents new capital from entering StakeLocker (only if Pool Delegate grants permission to the multisig in advance)
 
 ## Emergency Multisig
-## Chainlink Oracle Wrapper
+In the case of a more serious exploit where immediate emergency action must be taken to prevent further lost funds, the emergency multisig can be used. This multisig has the simple ability to call `setProtocolPause`, which sets `Globals.protocolPaused()` to `true`, which stops all external facing functions in the Maple protocol besides ERC-20 `transfer` and `transferFrom`. It is acknowledged that this is a highly powerful feature, so once the protocol is deemed to be in a stable and safe state, the `admin` of `Globals` will be set from the Emergency Multisig to `address(0)`, after which it cannot be added back.
+
