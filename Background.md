@@ -6,7 +6,7 @@ For Borrowers, Maple offers **transparent and efficient financing done entirely 
 * Funds can leverage their reputation to borrow undercollateralized without constant fear of liquidation and margin calls
 * Borrowers access pools of capital governed by smart contracts and liaise with Pool Delegates to confidentially complete loan assessments
 
-For Liquidity providers, Maple offers a **sustainable yield source through professionally managed lending pools.**
+For Liquidity Providers, Maple offers a **sustainable yield source through professionally managed lending pools.**
 
 * Diversified exposure across premium borrowers with staked MPL tokens providing reserve capital against loan defaults
 * Set and forget solution with diligence outsourced to Pool Delegates
