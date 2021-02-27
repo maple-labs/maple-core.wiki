@@ -6,7 +6,7 @@
 - [Security](https://github.com/maple-labs/maple-core/wiki/Security)
 
 # Core Concepts
-- [Pools](https://github.com/maple-labs/maple-core/wiki/Liquidity-Pools)
+- [Pools](https://github.com/maple-labs/maple-core/wiki/Pools)
 - [Loans](https://github.com/maple-labs/maple-core/wiki/Loans)
 - [MPL Token](https://github.com/maple-labs/maple-core/wiki/MPL-Token)
 - [Staking](https://github.com/maple-labs/maple-core/wiki/Staking)
