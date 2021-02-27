@@ -2,23 +2,24 @@
   <img src="https://www.maple.finance/static/logo-52b94a65fa2c9a7c9ede3cb978b2408f.png" />
 </p>
 
-## Protocol
+# Protocol
 - [Background **](https://github.com/balancer-labs/docs/blob/master/summary.md)
 - [Use Cases **](https://github.com/balancer-labs/docs/blob/master/summary.md)
 - [FAQ **](https://github.com/balancer-labs/docs/blob/master/summary.md)
 - [Protocol Actors](https://github.com/maple-labs/maple-core/wiki/Protocol-Actors)
 - [Glossary (WIP)](https://github.com/balancer-labs/docs/blob/master/summary.md)
 - [Smart Contract Architecture](https://github.com/maple-labs/maple-core/wiki/Smart-Contract-Architecture)
-- [Security **](https://github.com/balancer-labs/docs/blob/master/summary.md)
+- [Security](https://github.com/maple-labs/maple-core/wiki/Security)
 
-## Core Concepts
+# Core Concepts
 - [Pools](https://github.com/maple-labs/maple-core/wiki/Liquidity-Pools)
 - [Loans](https://github.com/maple-labs/maple-core/wiki/Loans)
+- [MPL Token](https://github.com/maple-labs/maple-core/wiki/MPL-Token)
 - [Staking](https://github.com/maple-labs/maple-core/wiki/Staking)
-- [MPL Token **](https://github.com/balancer-labs/docs/blob/master/summary.md)
 - [Lockers](https://github.com/maple-labs/maple-core/wiki/Lockers)
+- [Oracles](https://github.com/maple-labs/maple-core/wiki/Oracles)
 
-## Smart Contracts
+# Smart Contracts
 - [Pool Creation](https://github.com/maple-labs/maple-core/wiki/Pool-Creation)
 - [Loan Creation](https://github.com/maple-labs/maple-core/wiki/Loan-Creation)
 - [End-to-End Process Flow Diagrams](https://github.com/maple-labs/maple-core/wiki/End-to-End-Process-Flow-Diagrams)
@@ -30,5 +31,3 @@
 - [MapleGlobals](https://github.com/maple-labs/maple-core/wiki/MapleGlobals)
 - [MapleTreasury](https://github.com/maple-labs/maple-core/wiki/MapleTreasury)
 - [StakingRewards](https://github.com/maple-labs/maple-core/wiki/StakingRewards)
-
-
