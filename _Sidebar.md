@@ -5,7 +5,7 @@
 - [Protocol Actors](https://github.com/maple-labs/maple-core/wiki/Protocol-Actors)
 - [Glossary (WIP)](https://github.com/balancer-labs/docs/blob/master/summary.md)
 - [Smart Contract Architecture](https://github.com/maple-labs/maple-core/wiki/Smart-Contract-Architecture)
-- [Security **](https://github.com/balancer-labs/docs/blob/master/summary.md)
+- [Security](https://github.com/maple-labs/maple-core/wiki/Security)
 
 # Core Concepts
 - [Pools](https://github.com/maple-labs/maple-core/wiki/Liquidity-Pools)
