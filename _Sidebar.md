@@ -10,8 +10,8 @@
 # Core Concepts
 - [Pools](https://github.com/maple-labs/maple-core/wiki/Liquidity-Pools)
 - [Loans](https://github.com/maple-labs/maple-core/wiki/Loans)
-- [Staking](https://github.com/maple-labs/maple-core/wiki/Staking)
 - [MPL Token](https://github.com/maple-labs/maple-core/wiki/MPL-Token)
+- [Staking](https://github.com/maple-labs/maple-core/wiki/Staking)
 - [Lockers](https://github.com/maple-labs/maple-core/wiki/Lockers)
 - [Oracles](https://github.com/maple-labs/maple-core/wiki/Oracles)
 
