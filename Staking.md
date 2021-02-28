@@ -1,6 +1,6 @@
-Staking is done in the Maple protocol to insure Liquidity Providers against losses that could be sustained by Loan defaults. Staking is performed by more savvy DeFi users who would like to earn a higher yield, but with some more risk. 
+Staking is done in the Maple protocol to cover Liquidity Providers against losses that could be sustained by Loan defaults. Staking is performed by DeFi users who would like to earn a higher yield, and who are willing to assume more risk to do so. 
 
-In order to stake, users must add liquidity to the MPL-USDC 50-50 Balancer Pool to mint Balancer Pool Tokens (BPTs), or can buy these BPTs directly. Every Pool in Maple has a corresponding `StakeLocker` that it uses for its staking functionality. Once some BPTs are staked in the `StakeLocker`, StakeLocker Funds Distribution Tokens (FDTs) are minted and given to the Staker. These FDTs are used to claim all future interest that is earned by the StakeLocker corresponding to that Pool, since Pools reward their StakeLockers with a portion of the revenue generated in compensation for taking more risk.
+In order to stake, users must first add liquidity to the MPL-USDC 50-50 Balancer Pool to mint Balancer Pool Tokens (BPTs), or can buy these BPTs directly. Every Pool in Maple has a corresponding `StakeLocker` that it uses for its staking functionality. Once BPTs are staked in the `StakeLocker`, StakeLocker Funds Distribution Tokens (FDTs) are minted and given to the Staker. These FDTs are used to claim all future interest that is earned by the StakeLocker corresponding to that Pool, since Pools reward the StakeLockers with a portion of the revenue generated in compensation for assuming more risk.
 
 When a default occurs in a Loan, all the collateral in the CollateralLocker corresponding to that Loan is liquidated. Since the majority of Loans in the Maple protocol are undercollateralized, there will be a loss that is incurred by the Pool due to the difference between the amount recovered from the liquidation and the amount of principal owed on the Loan. 
 
@@ -21,7 +21,7 @@ In the example of a USDC Loan, this is doing the following:
 
 In the case where `availableSwapOut >= defaultSuffered`, there will be leftover BPTs that are returned to the StakeLocker, and the LiquidityLocker will be transferred an amount of USDC equal to the difference between the amount recovered from the liquidation and the amount of principal owed on the Loan. 
 
-In the case where `availableSwapOut < defaultSuffered` the entire amount of BPTs is burned, and there still is a shortfall, which is passed on to the LPs. This is covered in more depth on this [page](https://github.com/maple-labs/maple-core/wiki/PoolFDT).
+In the case where `availableSwapOut < defaultSuffered`, this means that the entire amount of BPTs staked to that Pool is burned, and there still is a shortfall, which is passed on to the LPs. This is covered in more depth on this [page](https://github.com/maple-labs/maple-core/wiki/PoolFDT).
 
 The burning mechanism uses `exitswapExternAmountOut` in Balancer, which is documented in Balancer's documentation [here](https://docs.balancer.finance/api/api#exitswapexternamountout).
 
