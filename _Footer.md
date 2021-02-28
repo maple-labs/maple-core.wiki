@@ -1,1 +1,1 @@
-Maple Finance | [Twitter](https://twitter.com/maplefinance) | [Discord](discord.gg/9WdQHNp9Ja) | [LinkedIn](https://www.linkedin.com/company/maplefinance/) | [Website](maple.finance)
+Maple Finance | [Twitter](https://twitter.com/maplefinance) | [Discord](discord.gg/9WdQHNp9Ja) | [LinkedIn](https://www.linkedin.com/company/maplefinance/) | [Website](https://maple.finance/)
