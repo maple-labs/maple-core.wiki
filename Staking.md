@@ -25,4 +25,4 @@ In the case where `availableSwapOut < defaultSuffered`, this means that the enti
 
 The burning mechanism uses `exitswapExternAmountOut` in Balancer, which is documented in Balancer's documentation [here](https://docs.balancer.finance/api/api#exitswapexternamountout).
 
-Essentially, the burning mechanism burns a number of BPTs and pulls out an amount of an asset from one side of the pool.
+Essentially, the burning mechanism burns a number of BPTs and pulls out an amount of an asset from one side of the pool to be applied to cover losses arising from Loan defaults.
