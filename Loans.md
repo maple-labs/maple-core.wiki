@@ -7,7 +7,7 @@ Loans in the Maple protocol are created by Borrowers and are used to facilitate 
   * Requested Loan Amount
   * Collateral Ratio
   * Funding Period (Time after which lenders can claim their capital back if requested amount hasn't been raised)
-* Gathering capital from lenders
+* Receiving capital from lenders
 * Drawing down on funded Loan
 * Making interest payments
 * Performing liquidations of collateral (if a loan defaults)
@@ -35,15 +35,15 @@ Once the requested amount of funds have been raised for a given Loan, the Borrow
 Currently the Maple protocol is only supporting interest-only loan structures, where interest is paid in constant amounts at regular intervals, and principal is returned on the last payment. 
 
 There are three payment calculators that are used in Maple:
-* `RepaymentCalc`: Calculates due interest, and principal if it's the last payment.
+* `RepaymentCalc`: Calculates due interest, and adds the principal if it's the last payment.
 * `LateFeeCalc`: Calculates late fees as a flat percentage of interest calculated by the `RepaymentCalc`.
 * `PremiumCalc`: Calculates a flat interest amount against the total principal when entire remaining Loan amount is paid back at once.
 
 In order to make payments on Loans, borrowers can choose to either call `makePayment` or `makeFullPayment`. `makeFullPayment` pays the remaining balance of the loan in one transaction including principal, using the `PremiumCalc` to calculate the amount of interest that should be paid. `makePayment` uses `RepaymentCalc` and `LateFeeCalc` if necessary to calculate the amount of interest that should be paid. 
 
-Payments in Maple are time-based, meaning that Borrowers will have different outcomes if they wait for different amounts of time to make a payment. The diagram below outlines the four scenarios Borrowers can face when making payments at different time intervals.
+Payments on Maple are time-based, meaning that Borrowers will have different outcomes if they wait for different amounts of time to make a payment. The diagram below outlines the four scenarios Borrowers can face when making payments at different time intervals.
 
 ![](https://user-images.githubusercontent.com/44272939/108933658-87d3d980-7619-11eb-8c4b-20ecf65c4f44.png)
 
 ## Liquidations
-Liquidations occur when the Borrower does not pay back the Loan after the Grace Period and/or Extended Grace Period have passed. Once this amount of time has passed, the Loan is considered to be in default. When a Loan is eligible for a default, `triggerDefault` becomes callable. First it is callable by all lenders (LoanFDT holders), then after the Extended Grace Period is over, it becomes a publicly callable function. `triggerDefault` takes all of the collateral in the `CollateralLocker`, and uses Uniswap to convert it into the asset that was used by the lenders to fund the Loan. The liquidated amount sits in the Loan contract, allowing LoanFDT holders to claim thier portions of it. If the amount liquidated is more that the principal owed on the Loan, the difference is returned to the Borrower.
+Liquidations occur when the Borrower does not pay back the Loan after the Grace Period and/or Extended Grace Period have passed. Once this amount of time has passed, the Loan is considered to be in default. When a Loan is in default, `triggerDefault` becomes callable. First it is callable by all lenders (LoanFDT holders), then after the Extended Grace Period is over, it becomes a publicly callable function. `triggerDefault` takes all of the collateral in the `CollateralLocker`, and uses Uniswap to convert it into the asset that was used by the lenders to fund the Loan. The liquidated amount sits in the Loan contract, allowing LoanFDT holders to claim thier portions of it. If the amount liquidated is more that the principal owed on the Loan, the difference is returned to the Borrower.
