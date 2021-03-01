@@ -1,0 +1,38 @@
+## Smart Contracts
+* `LoanLib`: Library that performs calculations for Loan
+* `PoolLib`: Library that performs calculations for Pool
+* `TokenUUID`: Library that generates a unique identifier for token symbols
+* `Util`: Library that calculates minAmount for Uniswap trades
+* `SafeMathInt`: SafeMath
+* `SafeMathUint`: SafeMath
+* `ChainlinkOracle`: Wrapper for Chainlink oracles that allows for manual price overrides
+* `UsdOracle`: Constant USD price oracle
+* `BasicFDT`: Basic FDT implementation for revenue, abstract
+* `ExtendedFDT`: Extension of FDT that accounts for losses, abstract
+* `FDT`: ERC-2222 token for distributing funds to token holders
+* `PoolFDT`: Pool inheritance of ExtendedFDT
+* `StakeLockerFDT`: StakeLocker inheritance of ExtendedFDT
+* `CollateralLocker`: Holds custody of collateral for loans
+* `CollateralLockerFactory`: Deploys CollateralLockers
+* `DebtLocker`: Holds custody of Loan FDT tokens on behalf of Pools
+* `DebtLockerFactory`: Deploys DebtLockers
+* `FundingLocker`: Holds custody of funds from Pools for Loans, before a drawdown is made
+* `FundingLockerFactory`: Deploys FundingLockers
+* `LateFeeCalc`: Calculates late fee payments for Loans
+* `LiquidityLocker`: Holds custody of the liquidityAsset of a Pool
+* `LiquidityLockerFactory`: Deploys LiquidityLockers
+* `Loan`: Contains all logic for funding, drawing down, making payments, and defaulting on loans. Issues FDT tokens to Loan funders so they make claims
+* `LoanFactory`: Deploys Loans
+* `MapleGlobals`: Central contract for managing whitelists (factories, pool delegates, calculators, assets) and general parameters for the protocol. Controlled by the governor multisig
+* `MapleToken`: MPL token. Inherits FDT so that it can distribute funds from the treasury.
+* `MapleTreasury`: Treasury that collects fees denominated in the loanAsset, converts them to USDC and then transfers to the MapleToken
+* `Pool`: Contains all logic for LP deposits, withdrawals, Pool funding, claiming, all accounting related to Pool
+* `PoolFactory`: Deploys Pools
+* `PremiumCalc`: Calculates premium payment if entire loan is paid back early
+* `RepaymentCalc`: Calculates payments for Loans
+* `StakeLocker`: Holds custody of staked MPL/loanAsset BPTs, to be used to burn and recover loanAsset in the case of a shortfall after liquidation during a default
+* `StakeLockerFactory`: Deploys StakeLockers
+* `StakingRewards`: Fork of SNX liquidity mining contract
+
+## Terminology/Variables
+
