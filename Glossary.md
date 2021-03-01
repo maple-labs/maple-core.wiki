@@ -35,5 +35,13 @@
 * `StakingRewards`: Fork of SNX liquidity mining contract
 
 ## Terminology/Variables
+### Tokens
 * `collateralAsset`: ERC-20 contract of asset used as collateral for Loans
-* `collateralAsset`: ERC-20 contract of asset used as collateral for Loans
+* `liquidityAsset`: ERC-20 contract of asset used as liquidity for Pools
+* `loanAsset`: ERC-20 contract of asset requested for Loans (same as liquidityAsset)
+* `stakeAsset`: ERC-20 contract of Balance Pool Tokens (BPTs) used for staking
+* `BPT`: Balancer Pool Token
+* `FDT`: Funds Distribution Token - used to distributed gains/losses to token holders
+* `LoanFDT`: FDT issued to Loan lenders to claim funds from Loan
+* `LoanFDT`: FDT issued to Loan lenders to claim funds from Loan
+
