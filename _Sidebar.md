@@ -1,6 +1,7 @@
 # Protocol
 - [Background](https://github.com/maple-labs/maple-core/wiki/Background)
 - [Protocol Actors](https://github.com/maple-labs/maple-core/wiki/Protocol-Actors)
+- [Glossary](https://github.com/maple-labs/maple-core/wiki/Glossary)
 - [Smart Contract Architecture](https://github.com/maple-labs/maple-core/wiki/Smart-Contract-Architecture)
 - [Security](https://github.com/maple-labs/maple-core/wiki/Security)
 
