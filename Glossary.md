@@ -35,4 +35,5 @@
 * `StakingRewards`: Fork of SNX liquidity mining contract
 
 ## Terminology/Variables
-
+* `collateralAsset`: ERC-20 contract of asset used as collateral for Loans
+* `collateralAsset`: ERC-20 contract of asset used as collateral for Loans
