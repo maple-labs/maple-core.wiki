@@ -66,5 +66,36 @@
 * `defaultSuffered`: Difference between `amountRecovered` and `principalOwed` after liquidation
 * `liquidationExcess`: If `amountRecovered > principalOwed`, amount of loanAsset that is to be returned to borrower
 
+### Accounting - Pool
+* `principalOut`: Sum of all outstanding principal on Loans
+* `stakingFee`: Fee for stakers   (in basis points)
+* `delegateFee`: Fee for delegates (in basis points)
+* `principalPenalty`: Max penalty on principal in basis points on early withdrawal
+* `penaltyDelay`: Time until total interest and principal is available after a deposit, in seconds
+* `liquidityCap`: Amount of liquidity tokens accepted by the Pool
+* `lockupPeriod`: Unix timestamp during which withdrawal is not allowed
 
-
+### Maple Globals
+* `BFactory`: Official Balancer pool factory
+* `governor`: Governor is responsible for management of global Maple variables
+* `mpl`: Maple Token is the ERC-2222 token for the Maple protocol
+* `mapleTreasury`: Maple Treasury is the Treasury which all fees pass through for conversion, prior to distribution
+* `admin`: Admin of the whole network, has the power to switch off/on the functionality of entire protocol
+* `gracePeriod`: Represents the amount of time a borrower has to make a missed payment before a default can be triggered
+* `extendedGracePeriod`: Extended time period provided to the borrowers to make their due payment. During this period LoanFDT holders are free to liquidate the Loan.
+* `swapOutRequired`: Represents minimum amount of Pool cover that a Pool Delegate has to provide before they can finalize a Pool
+* `unstakeDelay`: Parameter for unstake delay with relation to StakeLocker withdrawals
+* `drawdownGracePeriod`: Amount of time to allow borrower to drawdown on their loan after funding period ends
+* `investorFee`: Portion of drawdown that goes to Pool Delegates/individual lenders
+* `treasuryFee`: Portion of drawdown that goes to MapleTreasury
+* `maxSwapSlippage`: Maximum amount of slippage for Uniswap transactions
+* `protocolPaused`: Switch to pausedthe functionality of the entire protocol
+* `isValidLoanAsset`: Mapping of valid loanAssets
+* `isValidCollateralAsset`: Mapping of valid collateralAssets
+* `validCalcs`: Mapping of valid calculator contracts
+* `isValidPoolDelegate`: Validation data structure for Pool Delegates (prevent invalid addresses from creating pools)
+* `defaultUniswapPath`: Determines the liquidation path of various assets in Loans and Treasury.
+* `oracleFor`: Chainlink oracle for a given asset
+* `isValidPoolFactory`: Mapping of valid pool factories
+* `isValidLoanFactory`: Mapping of valid loan factories
+* `validSubFactories`: Mapping of valid sub factories
