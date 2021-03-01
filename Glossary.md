@@ -43,5 +43,28 @@
 * `BPT`: Balancer Pool Token
 * `FDT`: Funds Distribution Token - used to distributed gains/losses to token holders
 * `LoanFDT`: FDT issued to Loan lenders to claim funds from Loan
-* `LoanFDT`: FDT issued to Loan lenders to claim funds from Loan
+* `PoolFDT`: FDT issued to Pool Liquidity Providers to register gains/losses from a Pool
+* `StakeLockerFDT`: FDT issued to Pool Stakers to register gains/losses from a StakeLocker
+
+### Accounting - Loan
+* `apr`: APR in basis points        
+* `paymentsRemaining`: Number of payments remaining on the Loan
+* `termDays`: Total length of the Loan term in days
+* `paymentIntervalSeconds`: Time between Loan payments in seconds
+* `requestAmount`: Total requested amount for Loan
+* `collateralRatio`: Percentage of value of drawdown amount to post as collateral in basis points
+* `fundingPeriodSeconds`: Time for a Loan to be funded in seconds
+* `createdAt`: Timestamp of when Loan was instantiated
+* `principalOwed`: The principal owed (initially the drawdown amount)
+* `drawdownAmount`: The amount the borrower drew down, historical reference for calculators
+* `principalPaid`: Amount of principal that has been paid by borrower since Loan instantiation
+* `interestPaid`: Amount of interest that has been paid by borrower since Loan instantiation
+* `feePaid`: Amount of fees that have been paid by borrower since Loan instantiation
+* `excessReturned`: Amount of excess that has been returned to lenders after Loan drawdown
+* `amountLiquidated`: Amount of collateral that has been liquidated after default
+* `amountRecovered`: Amount of loanAsset  that has been recovered  after default
+* `defaultSuffered`: Difference between `amountRecovered` and `principalOwed` after liquidation
+* `liquidationExcess`: If `amountRecovered > principalOwed`, amount of loanAsset that is to be returned to borrower
+
+
 
