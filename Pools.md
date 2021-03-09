@@ -1,12 +1,12 @@
-Liquidity Pools, referred to as "Pools" in the Maple protocol are utilised to aggregate funding from liquidity providers and loaning it out to earn interest. There are three main actors that interact with Pools:
+Liquidity Pools, referred to as "Pools" in the Maple protocol are utilised to aggregate funding from liquidity Providers and loaning it out to earn interest. There are three main actors that interact with Pools:
 - Liquidity Providers
 - Stakers
 - Pool Delegates
 
 ## Liquidity Providers
-Liquidity providers provide capital to the Pool. The capital is then applied to fund loans to Borrowers which are approved by the Pool Delegate.
+Liquidity Providers provide capital to the Pool. The capital is then applied to fund loans to Borrowers which are approved by the Pool Delegate.
 
-Liquidity providers are able to perform the following actions:
+Liquidity Providers are able to perform the following actions:
 - `deposit`: Deposits funds (e.g. USDC) into the Pool (funds are actually held in the LiquidityLocker).
 - `withdraw`: Withdraws funds (e.g. USDC) from the Pool, plus any interest, minus any losses
 - `withdrawFunds`: Claims interest earned to-date
@@ -20,7 +20,7 @@ Stakers are able to perform the following actions:
 - `withdrawFunds`: Claims interest earned to date
 
 ## Pool Delegates
-Pool Delegates are in charge of managing the Pool's liquidity in a way that will earn an attractive yield. In order to open a Pool, a PoolDelegate must first be whitelisted by the MapleDAO address. After that, they must stake at least the minimum amount of BPTs required to meet the level of Pool coverage specified by MapleDAO. Once the Pool has been finalized, the Pool Delegate can start earning a portion of the interest earned using the capital from the LiquidityLocker.
+Pool Delegates are in charge of managing the Pool's liquidity in a way that will earn an attractive yield. In order to open a Pool, a Pool Delegate must first be whitelisted by the MapleDAO address. After that, they must stake at least the minimum amount of BPTs required to meet the level of Pool coverage specified by MapleDAO. Once the Pool has been finalized, the Pool Delegate can start earning a portion of the interest earned using the capital from the LiquidityLocker.
 
 Pool Delegates are able to perform the following actions:
 - `finalize`: Finalize Pool so LPs can deposit funds
@@ -28,6 +28,6 @@ Pool Delegates are able to perform the following actions:
 - `claim`: Claim any funds received from a Loan (interest, principal, fees, excess, liquidatedAmount) (NOTE: Anyone can call this, will be covered more in smart contract docs TODO: Add link)
 - Various admin setters that will be covered in more detail in (LINK)
 
-Below is a high level overview diagram of where funds move and which actors are resposible.
+Below is a high level overview diagram of where funds move and which actors are responsible.
 
 ![](https://user-images.githubusercontent.com/44272939/108764517-b457fa80-7520-11eb-9f32-73c09c278b92.png)
