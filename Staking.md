@@ -2,7 +2,7 @@ Staking is done in the Maple protocol to cover Liquidity Providers against losse
 
 In order to stake, users must first add liquidity to the MPL-USDC 50-50 Balancer Pool to mint Balancer Pool Tokens (BPTs), or can buy these BPTs directly. Every Pool in Maple has a corresponding `StakeLocker` that it uses for its staking functionality. Once BPTs are staked in the `StakeLocker`, StakeLocker Funds Distribution Tokens (FDTs) are minted and given to the Staker. These FDTs are used to claim all future interest that is earned by the StakeLocker corresponding to that Pool, since Pools reward the StakeLockers with a portion of the revenue generated in compensation for assuming more risk.
 
-When a default occurs in a Loan, all the collateral in the CollateralLocker corresponding to that Loan is liquidated. Since the majority of Loans in the Maple protocol are undercollateralized, there may be a loss that is incurred by the Pool due to the difference between the amount recovered from the liquidation and the amount of principal owed on the Loan. 
+When a default occurs in a Loan, all the collateral in the CollateralLocker corresponding to that Loan is liquidated. Since the majority of Loans in the Maple protocol are undercollateralized, there may be a loss that is incurred by the Pool due to the difference between the amount recovered from the liquidation and the amount of remaining principal owed on the Loan. 
 
 To cover this, all BPTs are pulled from the StakeLocker, the minimum amount needed is calculated using the following logic:
 ```
