@@ -5,7 +5,7 @@ MapleGlobals will also have the capability to stop every function in the protoco
 MapleGlobals governs the following parameters:
 * `gracePeriod` - Time after a due payment after which a Loan can be liquidated by lenders
 * `extendedGracePeriod` - Time after a due payment after which a Loan can be liquidated by anyone           
-* `swapOutRequired` - Minimum Pool coverage in liquidityAsset required to finalize a Pool, allowing LPs to deposit
+* `swapOutRequired` - Minimum Pool coverage (in USD) of liquidityAsset (priced in USD) required to finalize a Pool, allowing LPs to deposit
 * `unstakeDelay` - Amount of time after which a Staker can withdraw 100% of their deposited BPTs           
 * `drawdownGracePeriod` - Amount of time a Borrower has to draw down on a Loan before lenders can reclaim their capital
 * `investorFee` - Percentage in basis points of drawdown amount that is sent to lenders as an establishment fee
