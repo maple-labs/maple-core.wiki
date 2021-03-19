@@ -92,7 +92,7 @@ Functions affected by the protocol-wide `MapleGlobals.protocolPaused` switch:
   - `setAdmin`
 
 - `StakeLocker`
-  - `_transfer`
+  - `transfer`
   - `stake`
   - `unstake`
   - `withdrawFunds`
