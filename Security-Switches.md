@@ -73,7 +73,7 @@ Functions affected by the protocol-wide `MapleGlobals.protocolPaused` switch:
   - `createPool`
 
 - `Pool`
-  - `_transfer`
+  - `transfer`
   - `setLiquidityCap`
   - `deposit`
   - `withdraw`
