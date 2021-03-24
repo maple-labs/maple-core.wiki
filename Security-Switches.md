@@ -52,9 +52,7 @@ Pausable by limiting `liquidityCap` via `setLiquidityCap(0)`:
 
 ## Global Switches
 
-Functions affected by the protocol-wide `MapleGlobals.protocolPaused` switch:
-
-### Pausable:
+Functions pausable by the Emergency Admin (`MapleGlobals.admin`) via protocol-wide switch (`MapleGlobals.protocolPaused`):
 
 - `LoanFactory`
   - `createLoan`
