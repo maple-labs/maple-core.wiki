@@ -86,7 +86,7 @@
 * `swapOutRequired`: Represents minimum amount of Pool cover that a Pool Delegate has to provide before they can finalize a Pool
 * `unstakeDelay`: Parameter for unstake delay with relation to StakeLocker withdrawals
 * `drawdownGracePeriod`: Amount of time to allow borrower to drawdown on their loan after funding period ends
-* `investorFee`: Portion of drawdown that goes to Pool Delegates/individual lenders
+* `investorFee`: Portion of drawdown that goes to Pool Delegates
 * `treasuryFee`: Portion of drawdown that goes to MapleTreasury
 * `maxSwapSlippage`: Maximum amount of slippage for Uniswap transactions
 * `protocolPaused`: Switch to pausedthe functionality of the entire protocol
