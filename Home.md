@@ -26,6 +26,8 @@
 - [MapleTreasury](https://github.com/maple-labs/maple-core/wiki/MapleTreasury)
 - [StakingRewards](https://github.com/maple-labs/maple-core/wiki/StakingRewards)
 
+***
+
 <p align="center">
   <img src="https://maple.finance/static/logo-52b94a65fa2c9a7c9ede3cb978b2408f.png" height="60" />
 </p>
