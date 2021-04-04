@@ -38,7 +38,7 @@ In order to account for losses, FDT functionality was mirrored.
 
     `pointsPerShare = pointsPerShare + newlyAddedFunds / totalSupply`
 
-- Whenever a user claims rewards, `withdrawFunds()` gets called and their withdrawnFunds gets updated according to this equation:
+- Whenever a user recognizes losses, `recognizeLosses()` gets called and their `recognizedLosses` gets updated according to this equation:
 
     ```
     recognizableLosses = lossesPerShare * tokenBal + lossesCorrection - recognizedLosses[msg.sender]
