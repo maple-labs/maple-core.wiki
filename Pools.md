@@ -9,7 +9,7 @@ Liquidity Providers provide capital to the Pool. The capital is then applied to 
 Liquidity Providers are able to perform the following actions:
 - `deposit`: Deposits funds (e.g. USDC) into the Pool (funds are actually held in the LiquidityLocker).
 - `withdraw`: Withdraws funds (e.g. USDC) from the Pool, plus any interest, minus any losses
-- `transfer`: Transfer PoolFDTs
+- `transfer`: Transfer PoolFDTs (allowing for potential integrations/secondary markets)
 - `withdrawFunds`: Claims interest earned to-date
 
 ## Stakers
@@ -18,7 +18,7 @@ Stakers stake MPL/USDC Balancer Pool Tokens (BPTs) into the StakeLocker. This ac
 Stakers are able to perform the following actions:
 - `stake`: Deposits BPTs into the StakeLocker
 - `unstake`: Withdraws BPTs from the StakeLocker
-- `transfer`: Transfer StakeLockerFDTs
+- `transfer`: Transfer StakeLockerFDTs (allowing for potential integrations/secondary markets)
 - `withdrawFunds`: Claims interest earned to date
 
 ## Pool Delegates
