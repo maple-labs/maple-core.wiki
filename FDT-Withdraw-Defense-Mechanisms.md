@@ -1,8 +1,13 @@
-Due to the fact that the interest earned by the Maple protocol is earned in discrete large payments of interest rather that steady streams of income, it is important to prevent any possibility for malicious LPs to exploit the interest distribution mechanism in Pools.
+The Maple protocol must have defensive functionality to manage how LPs and Stakers enter and exit Pools and StakeLockers. This is for two reasons:
 
-To combat this, the Maple protocol has two mechanisms:
-* [Pool Lockup Period](https://github.com/maple-labs/maple-core/wiki/LP-Withdrawals#pool-lockup-period)
-* Withdraw Cooldown
+- Profit is earned in large discreet chunks (interest payments) rather than a steady stream of income, so short term exploits of the interest distribution mechanism must be avoided.
+- Defaults will cause losses for LP and Stakers, so premature withdrawals to avoid losses must be avoided.
+
+To combat this, the Maple protocol uses two mechanisms:
+* **Lockup Period** - A strict condition where all funds are locked for a certain amount of time
+* **Cooldown** - A condition where the user must "intend" to exit the contract and wait a specified amount of time before exiting, and must exit within a certain window. This is similar to AAVE's cooldown implementation
+
+It should be noted that the Pool and StakeLocker use these concepts in the same way, but they are managed in different contexts with different variables so they will each have dedicated sections on this page.
 
 To facilitate the use of the lockup period and allow for multiple deposits over time by a given LP, an [Effective Deposit Date](https://github.com/maple-labs/maple-core/wiki/LP-Withdrawals#effective-deposit-date) was used to prevent a strict reset on each deposit/transfer.
 
