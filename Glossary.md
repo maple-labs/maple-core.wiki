@@ -1,7 +1,6 @@
 ## Smart Contracts
 * `LoanLib`: Library that performs calculations for Loan
 * `PoolLib`: Library that performs calculations for Pool
-* `TokenUUID`: Library that generates a unique identifier for token symbols
 * `Util`: Library that calculates minAmount for Uniswap trades
 * `SafeMathInt`: SafeMath
 * `SafeMathUint`: SafeMath
@@ -32,13 +31,12 @@
 * `RepaymentCalc`: Calculates payments for Loans
 * `StakeLocker`: Holds custody of staked MPL/loanAsset BPTs, to be used to burn and recover loanAsset in the case of a shortfall after liquidation during a default
 * `StakeLockerFactory`: Deploys StakeLockers
-* `StakingRewards`: Fork of SNX liquidity mining contract
+* `StakingRewards`: Fork of SNX liquidity mining contract, to be used to reward LPs with MPL
 
 ## Terminology/Variables
 ### Tokens
 * `collateralAsset`: ERC-20 contract of asset used as collateral for Loans
 * `liquidityAsset`: ERC-20 contract of asset used as liquidity for Pools
-* `loanAsset`: ERC-20 contract of asset requested for Loans (same as liquidityAsset)
 * `stakeAsset`: ERC-20 contract of Balance Pool Tokens (BPTs) used for staking
 * `BPT`: Balancer Pool Token
 * `FDT`: Funds Distribution Token - used to distributed gains/losses to token holders
@@ -53,10 +51,10 @@
 * `paymentIntervalSeconds`: Time between Loan payments in seconds
 * `requestAmount`: Total requested amount for Loan
 * `collateralRatio`: Percentage of value of drawdown amount to post as collateral in basis points
-* `fundingPeriodSeconds`: Time for a Loan to be funded in seconds
+* `fundingPeriod`: Time for a Loan to be funded in seconds
+* `defaultGracePeriod`: Represents the amount of time a borrower has to make a missed payment before a default can be triggered
 * `createdAt`: Timestamp of when Loan was instantiated
 * `principalOwed`: The principal owed (initially the drawdown amount)
-* `drawdownAmount`: The amount the borrower drew down, historical reference for calculators
 * `principalPaid`: Amount of principal that has been paid by borrower since Loan instantiation
 * `interestPaid`: Amount of interest that has been paid by borrower since Loan instantiation
 * `feePaid`: Amount of fees that have been paid by borrower since Loan instantiation
@@ -76,16 +74,14 @@
 * `lockupPeriod`: Unix timestamp during which withdrawal is not allowed
 
 ### Maple Globals
-* `BFactory`: Official Balancer pool factory
 * `governor`: Governor is responsible for management of global Maple variables
 * `mpl`: Maple Token is the ERC-2222 token for the Maple protocol
 * `mapleTreasury`: Maple Treasury is the Treasury which all fees pass through for conversion, prior to distribution
 * `admin`: Admin of the whole network, has the power to switch off/on the functionality of entire protocol
-* `gracePeriod`: Represents the amount of time a borrower has to make a missed payment before a default can be triggered
-* `extendedGracePeriod`: Extended time period provided to the borrowers to make their due payment. During this period LoanFDT holders are free to liquidate the Loan.
+* `defaultGracePeriod`: Represents the amount of time a borrower has to make a missed payment before a default can be triggered
 * `swapOutRequired`: Represents minimum amount of Pool cover that a Pool Delegate has to provide before they can finalize a Pool
 * `unstakeDelay`: Parameter for unstake delay with relation to StakeLocker withdrawals
-* `drawdownGracePeriod`: Amount of time to allow borrower to drawdown on their loan after funding period ends
+* `fundingPeriod`: Amount of time to allow borrower to drawdown on their loan after funding period ends
 * `investorFee`: Portion of drawdown that goes to Pool Delegates
 * `treasuryFee`: Portion of drawdown that goes to MapleTreasury
 * `maxSwapSlippage`: Maximum amount of slippage for Uniswap transactions
