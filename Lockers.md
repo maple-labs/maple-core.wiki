@@ -2,7 +2,7 @@ In order to allow for a higher degree of modularity and flexibility in the creat
 
 * **Pool**
   * **LiquidityLocker**: Holds custody of the ERC-20 asset used for liquidity for funding Loans.
-  * **DebtLocker**: Holds custody of LoanFDTs, used to claim revenue from Loans and make permissioned calls for liquidations.
+  * **DebtLocker**: Holds custody of LoanFDTs, used to claim revenue from Loans and make permissioned calls for liquidations, covered in more detail here (TODO MAKE PAGE).
   * **StakeLocker**: Holds custody of BPTs, used as a reserve to cover losses from defaulted Loans.
 * **Loan**
   * **FundingLocker**: Holds custody of the ERC-20 asset used for borrowing during the funding period (pre-drawdown)
