@@ -8,7 +8,6 @@ Loans in the Maple protocol are created by Borrowers and are used to facilitate 
   * Requested Loan Denomination
   * Collateral Ratio
   * Collateral Denomination 
-  * Funding Period (Time after which lenders can claim their capital back if requested amount hasn't been raised)
 * Receiving capital from lenders
 * Drawing down on funded Loan
 * Making interest payments
