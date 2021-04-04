@@ -44,7 +44,7 @@ In order to make payments on Loans, borrowers can choose to either call `makePay
 
 Payments on Maple are time-based, meaning that Borrowers will have different outcomes if they wait for different amounts of time to make a payment. The diagram below outlines the three scenarios Borrowers can face when making payments at different time intervals.
 
-![](https://user-images.githubusercontent.com/44272939/108933658-87d3d980-7619-11eb-8c4b-20ecf65c4f44.png)
+![](https://user-images.githubusercontent.com/44272939/113520733-3d704180-9563-11eb-86d4-aef30be183d6.png)
 
 ## Liquidations
 Liquidations occur when the Borrower does not pay back the Loan after the Grace Period and/or Extended Grace Period have passed. Once this amount of time has passed, the Loan is considered to be in default. When a Loan is in default, `triggerDefault` becomes callable. First it is callable by all lenders (LoanFDT holders), then after the Extended Grace Period is over, it becomes a publicly callable function. `triggerDefault` takes all of the collateral in the `CollateralLocker`, and uses Uniswap to convert it into the asset that was used by the lenders to fund the Loan. The liquidated amount sits in the Loan contract, allowing LoanFDT holders to claim their portions of it. If the amount liquidated is more than the principal owed on the Loan, the difference is returned to the Borrower.
