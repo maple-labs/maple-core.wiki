@@ -13,7 +13,7 @@ The Pool Lockup Period is a simple lockup period condition that specifies that i
 In order to properly account for the scenario of a given LP depositing multiple times in a given Pool over time, an effective deposit date must be used. This timestamp value is a weighted representation of the effective single deposit date of the user based on their deposit amounts. This value is determined using the following equation:
 
 ```
-coefficient = depositAmount/(currentDeposit + depositAmount)
+coefficient = depositAmount / (currentDeposit + depositAmount)
 depositDate = existingDepositDate + (block.timestamp - existingDepositDate) * coefficient
 ```
 
