@@ -23,4 +23,4 @@
 - [Pool Accounting](https://github.com/maple-labs/maple-core/wiki/Pool-Accounting)
 - [MapleGlobals](https://github.com/maple-labs/maple-core/wiki/MapleGlobals)
 - [MapleTreasury](https://github.com/maple-labs/maple-core/wiki/MapleTreasury)
-- [StakingRewards](https://github.com/maple-labs/maple-core/wiki/StakingRewards)
+- [MplRewards](https://github.com/maple-labs/maple-core/wiki/MplRewards)
