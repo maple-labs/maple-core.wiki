@@ -9,6 +9,8 @@ To combat this, the Maple protocol uses two mechanisms:
 
 It should be noted that the Pool and StakeLocker use these concepts in the same way, but they are managed in different contexts with different variables so they will each have dedicated sections on this page.
 
+# PoolFDT Defense Mechanisms
+
 To facilitate the use of the lockup period and allow for multiple deposits over time by a given LP, an [Effective Deposit Date](https://github.com/maple-labs/maple-core/wiki/LP-Withdrawals#effective-deposit-date) was used to prevent a strict reset on each deposit/transfer.
 
 ## Pool Lockup Period
