@@ -8,7 +8,7 @@ For Borrowers, Maple offers **transparent and efficient financing done entirely 
 
 For Liquidity Providers, Maple offers a **sustainable yield source through professionally managed lending pools.**
 
-* Diversified exposure across premium borrowers with staked MPL-USDC 50-50 Balancer Pool tokens providing reserve capital against loan defaults
+* Diversified exposure across premium borrowers with staked MPL-USDC 50-50 Balancer Pool Tokens providing reserve capital against loan defaults
 * Set and forget solution with diligence outsourced to Pool Delegates
 * Interest is accrued and reinvested to enable capital to compound over time
 
@@ -25,7 +25,7 @@ For Pool Delegates, Maple is a **vehicle to attract funding and earn performance
 
 **Liquidity Providers (LPs)** deposit funds into a Liquidity Pool in order to fund loans and earn yield. In return, they receive an LP token representing their share of the pool.
 
-**Pool Delegates** are responsible for managing each pool. They perform diligence and agree terms with Borrowers through smart contract technology. Pool Delegates are required to stake MPL-USDC 50-50 Balancer Pool tokens in their Pool to cover defaults, aligning their incentives with Liquidity Providers.
+**Pool Delegates** are responsible for managing each pool. They perform diligence and agree terms with Borrowers through smart contract technology. Pool Delegates are required to stake MPL-USDC 50-50 Balancer Pool Tokens in their Pool to cover defaults, aligning their incentives with Liquidity Providers.
 
 **Borrowers** request capital from the platform by creating a Loan Vault (which holds collateral and receives funding) and inputting requested loan terms. Once these terms are agreed with a Pool Delegate, Borrowers can withdraw the requested funds for a fixed term, at a fixed rate, and at a fixed collateralisation level.
 
