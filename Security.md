@@ -4,10 +4,14 @@ Security is of the utmost importance in the Maple protocol. In order to ensure t
 The Maple protocol has extensive testing of all functionality, using [HEVM](http://dapp.tools/hevm/) to perform native Solidity unit and fuzz testing against a fork of Ethereum mainnet.
 
 ## External Smart Contract Audits
-The Maple protocol will be undergoing a full scope protocol audit with external auditors [Dedaub](https://www.dedaub.com/) and [Peckshield](https://peckshield.com/en). The results of these audits will be posted in this wiki upon completion, and any necessary changes to the protocol will be made before mainnet launch.
+The Maple protocol will be undergoing a full scope protocol audit with external auditors [Dedaub](https://www.dedaub.com/) and [Peckshield](https://peckshield.com/en). The final reports from these audits are posted below:
+- [Dedaub-Audit-Report-Maple-Core.pdf](https://github.com/maple-labs/maple-core/files/6255279/Dedaub-Audit-Report-Maple-Core.pdf)
+- [Dedaub-Audit-Report-MPL-ERC20.pdf](https://github.com/maple-labs/maple-core/files/6255280/Dedaub-Audit-Report-MPL-ERC20.pdf)
+- [PeckShield-Audit-Report-Maple-Core.pdf](https://github.com/maple-labs/maple-core/files/6255281/PeckShield-Audit-Report-Maple-Core.pdf)
+- [PeckShield-Audit-Report-MPL-ERC20.pdf](https://github.com/maple-labs/maple-core/files/6255282/PeckShield-Audit-Report-MPL-ERC20.pdf)
 
-## Bug Bounty Program
-After audits are conducted and all necessary changes have been made to the smart contracts, the protocol will be deployed to the Kovan testnet, with a large amount of capital in the system, similar to what is expected to be present at launch. This deployed code will be sent to [Immunefi](https://immunefi.com/), and a bug bounty program will be started.
+## Code Arena Competition
+After audits are conducted and all necessary changes have been made to the smart contracts, the protocol will be made public and will be submitted for a [Code Arena](https://code423n4.com/) competition.
 
 ## Smart Contract Monitoring System
 Once all smart contracts are deployed to mainnet, a smart contract monitoring system will be used to immediately identify any suspicious/malicious behaviour against the protocol. The team is still evaluating which product to use for this, but [Tenderly](https://tenderly.co/) will probably be used.
