@@ -57,7 +57,7 @@ To allow/encourage future composability with PoolFDT tokens, it was decided that
 The StakerLocker Lockup Period is a simple lockup period condition that specifies that if a user hasn't waited a specified period of time after staking, they cannot unstake. An example of this is a user who stakes on day 0. That user will not be able to unstake any BPTs until day 90 if the lockup period for that StakeLocker is 90 days.
 
 ## Effective Stake Date
-In order to properly account for the scenario of a given Staker depositing multiple times in a given StakeLocker over time, an effective stake date must be used. This timestamp value is a weighted representation of the effective single stake date of the user based on their stake amounts. This value is determined using the following equation:
+In order to properly account for the scenario of a given Staker staking multiple times in a given StakeLocker over time, an effective stake date must be used. This timestamp value is a weighted representation of the effective single stake date of the user based on their stake amounts. This value is determined using the following equation:
 
 ```
 coefficient = stakeAmount/(currentStake + stakeAmount)
