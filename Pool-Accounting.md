@@ -2,7 +2,7 @@ In the Maple protocol, financial accounting of Pools must be done using a combin
 
 In order to maintain consistency between the total value of a Pool and the total claimable funds by Liquidity Providers, the following invariant must be satisfied:
 
-`liquidityLockerBal + principalOut = fdtTotalSupply + interestSum - bptShortfall`
+`liquidityLockerBal + principalOut = fdtTotalSupply + interestSum - poolLosses`
 
 The left side of the equation represents actual ERC-20 balances (using USDC as an example):
 * `liquidityLockerBal` is the current balance of USDC in the LiquidityLocker
@@ -11,7 +11,7 @@ The left side of the equation represents actual ERC-20 balances (using USDC as a
 The right side of the equation represents the accounting used to account for LP claimable funds
 * `fdtTotalSupply` is equal to the net amount of deposits/withdrawals of USDC that have made by LPs 
 * `interestSum` is the sum of all interest that has been claimed by the Pool since instantiation
-* `bptShortfall` is the sum of all losses incurred by the Pool since instantiation. This value is only incremented when a Loan defaults, the maximum of BPTs have been burned, and there is still a shortfall. This concept is covered in more depth on this [page](https://github.com/maple-labs/maple-core/wiki/PoolFDT)
+* `poolLosses` is the sum of all losses incurred by the Pool since instantiation. This value is only incremented when a Loan defaults, the maximum of BPTs have been burned, and there is still a shortfall. This concept is covered in more depth on this [page](https://github.com/maple-labs/maple-core/wiki/PoolFDT)
 
 Below is an example of how this accounting works for interest payments and BPT shortfalls:
 
@@ -25,7 +25,7 @@ principalOut       = 0
 
 fdtTotalSupply = 1000
 interestSum    = 0
-bptShortfall   = 0
+poolLosses     = 0
 
 Invariant: 1000 + 0 = 1000 + 0 - 0 
 
@@ -38,7 +38,7 @@ principalOut       = 500
 
 fdtTotalSupply = 1000
 interestSum    = 0
-bptShortfall   = 0
+poolLosses     = 0
 
 Invariant: 500 + 500 = 1000 + 0 - 0 
 
@@ -51,7 +51,7 @@ principalOut       = 500
 
 fdtTotalSupply = 1000
 interestSum    = 50
-bptShortfall   = 0
+poolLosses     = 0
 
 Invariant: 550 + 500 = 1000 + 50 - 0 
 
@@ -69,23 +69,7 @@ principalOut       = 500 - 500
 
 fdtTotalSupply = 1000
 interestSum    = 50
-bptShortfall   = 200
+poolLosses     = 200
 
 Invariant: 850 + 0 = 1000 + 50 - 200
 ```
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
