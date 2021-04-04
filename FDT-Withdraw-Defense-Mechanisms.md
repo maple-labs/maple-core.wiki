@@ -87,10 +87,10 @@ function isUnstakeAllowed(address from) public view returns (bool) {
 This handles four scenarios: 
 1. **Pre-Cooldown:** `unstakeCooldown` is not set, so `block.timestamp + globals.stakerCooldownPeriod() > globals.stakerUnstakeWindow()` (returns false)
 2. **During Cooldown:** `unstakeCooldown + globals.stakerCooldownPeriod() > block.timestamp`, so there is an overflow, making LHS > RHS (returns false) 
-3. **Withdraw Window:** `block.timestamp - (unstakeCooldown + globals.stakerCooldownPeriod()) <= globals.stakerUnstakeWindow()` this is true, (returns true)
-4. **After Withdraw Window:** `block.timestamp - (unstakeCooldown + globals.stakerCooldownPeriod())` is now greater than `globals.stakerUnstakeWindow()` (returns false)
+3. **Unstake Window:** `block.timestamp - (unstakeCooldown + globals.stakerCooldownPeriod()) <= globals.stakerUnstakeWindow()` this is true, (returns true)
+4. **After Unstake Window:** `block.timestamp - (unstakeCooldown + globals.stakerCooldownPeriod())` is now greater than `globals.stakerUnstakeWindow()` (returns false)
 
 To allow/encourage future composability with StakeLockerFDT tokens, it was decided that StakeLockerFDT transfers should be allowed without the sender having to `intendToUnstake`. However, the **receiver** of the funds must not be in an intending to unstake state, this prevents the sender from being able to exit the StakeLocker prematurely. This means they can either have an unset `unstakeCooldown` or are past their unstake window. The diagram below provides a visual representation of the cooldown mechanism.
 
-![](https://user-images.githubusercontent.com/44272939/113522795-8b8c4180-9571-11eb-8c96-dc11eafadec5.png)
+![](https://user-images.githubusercontent.com/44272939/113522769-5253d180-9571-11eb-96e5-73e1ece8ab86.png)
 
