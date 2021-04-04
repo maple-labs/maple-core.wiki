@@ -7,7 +7,7 @@ Creating a Pool in Maple is a multi-step process, which requires the following p
 4. `globals.setValidPoolFactory(address(poolFactory), true);` - Validate PoolFactory
 5. `globals.setValidSubFactory(address(poolFactory), address(llFactory), true);` - Validate LiquidityLockerFactory
 6. `globals.setValidSubFactory(address(poolFactory), address(slFactory), true);` - Validate StakeLockerFactory
-7. `globals.setPoolDelegateWhitelist(address(poolDelegate), true);` - Whitelist PoolDelegate
+7. `globals.setPoolDelegateAllowlist(address(poolDelegate), true);` - Validate PoolDelegate
 8. `globals.setLoanAsset(USDC, true);` - Whitelist ERC-20 to be used by Pool (example: USDC)
 9. Create and finalize 50-50 MPL-USDC Balancer Pool (example for USDC, if liquidityAsset is DAI, must create and finalize MPL-DAI 50-50 Balancer Pool. Other pair asset MUST be MPL)
 
