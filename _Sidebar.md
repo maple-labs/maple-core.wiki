@@ -18,7 +18,7 @@
 - [Loan Creation](https://github.com/maple-labs/maple-core/wiki/Loan-Creation)
 - [End-to-End Process Flow Diagrams](https://github.com/maple-labs/maple-core/wiki/End-to-End-Process-Flow-Diagrams)
 - [FundsDistributionToken (FDT)](https://github.com/maple-labs/maple-core/wiki/FundsDistributionToken-(FDT))
-- [PoolFDT](https://github.com/maple-labs/maple-core/wiki/PoolFDT)
+- [PoolFDT](https://github.com/maple-labs/maple-core/wiki/ExtendedFDT)
 - [LP Withdrawals](https://github.com/maple-labs/maple-core/wiki/LP-Withdrawals)
 - [Staker Withdrawals](https://github.com/maple-labs/maple-core/wiki/Staker-Withdrawals)
 - [Pool Accounting](https://github.com/maple-labs/maple-core/wiki/Pool-Accounting)
