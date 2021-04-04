@@ -21,7 +21,7 @@ Loans are instantiated from `LoanFactory` contracts, which are whitelisted in `M
 - The Loan is set to `Live` status
 
 ## Loan Funding
-Once a Loan is instantiated, both EOAs and Pools can fund it, and Loans can have multiple lenders. In this stage, lenders lend funds to a Loan by calling `fundLoan`. This moves capital into the `FundingLocker` and mints LoanFDTs to the lender. LoanFDTs are tokens that represent a claim on the principal of the loan plus any interest that gets generated. In order for a Loan to be funded, it must be in the `Live` state.
+Once a Loan is instantiated, only validated Pools can fund it, and Loans can have multiple Pools fund their loan. In this stage, Pools lend funds to a Loan by calling `fundLoan`. This moves capital into the `FundingLocker` and mints LoanFDTs to the Pool (held custody in a DebtLocker (TODO: ADD LINK). LoanFDTs are tokens that represent a claim on the principal of the loan plus any interest that gets generated. In order for a Loan to be funded, it must be in the `Live` state.
 
 ## Loan Drawdown
 Once the requested amount of funds have been raised for a given Loan, the Borrower can drawdown against it. They can drawdown any amount that is both above the requested Loan amount, and below the current balance of the `FundingLocker`. When the Borrower calls `drawdown`, the following happens:
@@ -42,7 +42,7 @@ There are three payment calculators that are used in Maple:
 
 In order to make payments on Loans, borrowers can choose to either call `makePayment` or `makeFullPayment`. `makeFullPayment` pays the remaining balance of the loan in one transaction including principal, using the `PremiumCalc` to calculate the amount of interest that should be paid. `makePayment` uses `RepaymentCalc` and `LateFeeCalc` if necessary to calculate the amount of interest that should be paid. 
 
-Payments on Maple are time-based, meaning that Borrowers will have different outcomes if they wait for different amounts of time to make a payment. The diagram below outlines the four scenarios Borrowers can face when making payments at different time intervals.
+Payments on Maple are time-based, meaning that Borrowers will have different outcomes if they wait for different amounts of time to make a payment. The diagram below outlines the three scenarios Borrowers can face when making payments at different time intervals.
 
 ![](https://user-images.githubusercontent.com/44272939/108933658-87d3d980-7619-11eb-8c4b-20ecf65c4f44.png)
 
