@@ -4,19 +4,11 @@ In order to stake, users must first add liquidity to the MPL-USDC 50-50 Balancer
 
 When a default occurs in a Loan, all the collateral in the CollateralLocker corresponding to that Loan is liquidated. Since the majority of Loans in the Maple protocol are undercollateralized, there may be a loss that is incurred by the Pool due to the difference between the amount recovered from the liquidation and the amount of remaining principal owed on the Loan. 
 
-To cover this, all BPTs are pulled from the StakeLocker, the minimum amount needed is calculated using the following logic:
-```
-uint256 availableSwapOut = CalcBPool.getSwapOutValueLocker(stakeAsset, address(liquidityAsset), stakeLocker);
-uint256 maxSwapOut       = liquidityAsset.balanceOf(stakeAsset).mul(IBPool(stakeAsset).MAX_OUT_RATIO()).div(WAD);  // Max amount that can be swapped 
+To cover this, all BPTs are pulled from the StakeLocker. In the example of a USDC Loan, the minimum amount needed is calculated using the following logic:
 
-availableSwapOut = availableSwapOut > maxSwapOut ? maxSwapOut : availableSwapOut;
-swapAmount       = availableSwapOut >= defaultSuffered ? defaultSuffered : availableSwapOut;
-```
-
-In the example of a USDC Loan, this is doing the following:
 1. Calculating the total available swapOut amount in the stakeLocker (denominated in USDC)
 2. Calculating the maximum allowed swapOut amount of the Balancer pool (done by multiplying the current USDC supply present in the Balancer pool by the `MAX_OUT_RATIO` constant in Balancer, which is 1/3 of the current USDC supply)
-3. Using the minimum between these two values
+3. Using the minimum between these two values (`availableSwapOut`)
 4. Using the minimum between the result and `defaultSuffered`
 
 In the case where `availableSwapOut >= defaultSuffered`, there will be leftover BPTs that are returned to the StakeLocker, and the LiquidityLocker will be transferred an amount of USDC equal to the difference between the amount recovered from the liquidation and the amount of principal owed on the Loan. 
