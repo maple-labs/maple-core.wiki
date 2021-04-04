@@ -20,7 +20,7 @@ In the context of a StakeLocker:
 - Profits are captured by the standard `fundsToken` approach, using the balance of `liquidityAsset` in the contract
 - Losses are captured by the `bptLosses` storage variable. 
 
-The `interestSum` accounting works in the exact same way as the typical FDT outlined on this [page](https://github.com/maple-labs/maple-core/wiki/FundsDistributionToken-(FDT)), just using a storage variable instead of an ERC-20 balance. The reason for this is that the interest earned is not held in the Pool contract itself, but rather the LiquidityLocker.
+The `interestSum` accounting works in the exact same way as the typical FDT outlined on this [page](https://github.com/maple-labs/maple-core/wiki/FundsDistributionToken-(FDT)), just using a storage variable instead of an ERC-20 balance. The reason for this is that the interest earned is not held in the Pool contract itself, but rather the LiquidityLocker. Pool accounting is covered in more detail on this [page](https://github.com/maple-labs/maple-core/wiki/Pool-Accounting).
 
 In order to account for losses, FDT functionality was mirrored.
 
