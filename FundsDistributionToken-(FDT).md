@@ -38,5 +38,5 @@ Users change their FDT balance in the following ways for each of the relevant co
 - Loan: `mint` FDTs on `fundLoan()`
 - MapleToken: `mint` and `transfer` ERC-20 functionality
 - StakeLocker: `mint` FDTs on `stake`, `transfer`, `burn` FDTs on `unstake`
-- Pool: `mint` PoolFDTs on `deposit`, `transfer`, `burn` PoolFDTs on `withdraw`, 
+- Pool: `mint` PoolFDTs on `deposit`, `transfer`, `burn` PoolFDTs on `withdraw`
 
