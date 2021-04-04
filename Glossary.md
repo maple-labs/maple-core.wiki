@@ -84,6 +84,11 @@
 * `fundingPeriod`: Amount of time to allow borrower to drawdown on their loan after funding period ends
 * `investorFee`: Portion of drawdown that goes to Pool Delegates
 * `treasuryFee`: Portion of drawdown that goes to MapleTreasury
+* `minLoanEquity`: Minimum amount of LoanFDTs required to trigger liquidations (basis points percentage of totalSupply)   
+* `stakerCooldownPeriod`: Period (in secs) after which stakers are allowed to unstake  their BPTs  from the StakeLocker contract
+* `lpCooldownPeriod`: Period (in secs) after which LPs are allowed to withdraw their funds from the Pool contract
+* `stakerUnstakeWindow`:  Window of time (in secs) after `stakerCooldownPeriod` that a user has to withdraw before their intent to unstake  is invalidated
+* `lpWithdrawWindow`: Window of time (in secs) after `lpCooldownPeriod` that a user has to withdraw before their intent to withdraw is invalidated
 * `maxSwapSlippage`: Maximum amount of slippage for Uniswap transactions
 * `protocolPaused`: Switch to pausedthe functionality of the entire protocol
 * `isValidLoanAsset`: Mapping of valid loanAssets
