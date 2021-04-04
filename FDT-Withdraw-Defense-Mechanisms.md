@@ -28,6 +28,10 @@ As a user deposits a larger amount compared to their existing balance, the effec
 
 ![](https://user-images.githubusercontent.com/44272939/109070399-7396e780-76c0-11eb-852e-664b9903467d.png)
 
+## Withdraw Cooldown
+
+![](https://user-images.githubusercontent.com/44272939/113522795-8b8c4180-9571-11eb-8c96-dc11eafadec5.png)
+
 # StakeLockerFDT Defense Mechanisms
 
 Withdrawals of BPTs are controlled in a similar way to Pool withdrawals for two reasons:
