@@ -4,7 +4,7 @@ The Maple protocol must have defensive functionality to manage how LPs and Stake
 - Defaults will incur losses for LP and Stakers, so premature withdrawals to avoid losses must be avoided.
 
 To combat this, the Maple protocol uses two mechanisms:
-* **Lockup Period** - A strict condition where all funds are locked for a certain amount of time.
+* **Lockup Period** - A strict condition where all of a user's funds are locked for a certain amount of time.
 * **Cooldown** - A condition where the user must "intend" to exit the contract and wait a specified amount of time before exiting, and must exit within a certain window. This is similar to AAVE's cooldown implementation.
 
 It should be noted that the Pool and StakeLocker use these concepts in the same way, but they are managed in different contexts with different variables so they will each have dedicated sections on this page.
