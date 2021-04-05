@@ -1,4 +1,4 @@
-The Maple protocol must have defensive functionality to manage how LPs and Stakers enter and exit Pools and StakeLockers. This is for two reasons:
+The Maple protocol must have defensive functionality to manage how LPs and Stakers exit Pools and StakeLockers. This is for two reasons:
 
 - Profit is earned in large discreet chunks (interest payments) rather than a steady stream of income, so short term exploits of the interest distribution mechanism must be avoided.
 - Defaults will cause losses for LP and Stakers, so premature withdrawals to avoid losses must be avoided.
