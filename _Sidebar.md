@@ -21,6 +21,7 @@
 - [ExtendedFDT](https://github.com/maple-labs/maple-core/wiki/ExtendedFDT)
 - [FDT Exit Defense Mechanisms](https://github.com/maple-labs/maple-core/wiki/FDT-Exit-Defense-Mechanisms)
 - [Pool Accounting](https://github.com/maple-labs/maple-core/wiki/Pool-Accounting)
+- [Pool Claim Function](https://github.com/maple-labs/maple-core/wiki/Pool-Claim-Function)
 - [MapleGlobals](https://github.com/maple-labs/maple-core/wiki/MapleGlobals)
 - [MapleTreasury](https://github.com/maple-labs/maple-core/wiki/MapleTreasury)
 - [MplRewards](https://github.com/maple-labs/maple-core/wiki/MplRewards)
