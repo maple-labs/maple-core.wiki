@@ -61,7 +61,7 @@ In order to properly account for the scenario of a given Staker staking multiple
 
 ```
 coefficient = stakeAmount/(currentStake + stakeAmount)
-stakeDate = existingStakeDate + (block.timestamp - existingStakeDate) * coefficient
+stakeDate   = existingStakeDate + (block.timestamp - existingStakeDate) * coefficient
 ```
 
 As a user stakes a larger amount compared to their existing balance, the effective stake date asymptotically approaches the current timestamp. The figure below shows a scenario where a user has an existing stake of 100 BPTs deposited on Day 1. The line represents their effective deposit dates for different deposit amounts on Day 10. It can be seen that as the amounts get larger, the effective stake date approaches Day 10.
