@@ -27,8 +27,8 @@ Pool Delegates are in charge of managing the Pool's liquidity in a way that will
 Pool Delegates are able to perform the following actions:
 - `finalize`: Finalize Pool so LPs can deposit funds
 - `fundLoan`: Moves liquidity out of LiquidityLocker and into an active loan
-- `claim`: Claim any funds received from a Loan (interest, principal, fees, excess, liquidatedAmount) (NOTE: Anyone can call this, will be covered more in smart contract docs TODO: Add link)
-- Various admin setters that will be covered in more detail in (LINK)
+- `claim`: Claim any funds received from a Loan (interest, principal, fees, excess, liquidatedAmount) (more detail on this [here](https://github.com/maple-labs/maple-core/wiki/Pool-Claim-Function))
+- Admin actions (TODO page)
 
 Below is a high level overview diagram of where funds move and which actors are responsible.
 
