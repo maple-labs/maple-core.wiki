@@ -20,6 +20,7 @@
 - [FundsDistributionToken (FDT)](https://github.com/maple-labs/maple-core/wiki/FundsDistributionToken-(FDT))
 - [ExtendedFDT](https://github.com/maple-labs/maple-core/wiki/ExtendedFDT)
 - [FDT Exit Defense Mechanisms](https://github.com/maple-labs/maple-core/wiki/FDT-Exit-Defense-Mechanisms)
+- [Pool Delegate Admin Actions](https://github.com/maple-labs/maple-core/wiki/PoolDelegate-Admin-Actions)
 - [Pool Accounting](https://github.com/maple-labs/maple-core/wiki/Pool-Accounting)
 - [Pool Claim Function](https://github.com/maple-labs/maple-core/wiki/Pool-Claim-Function)
 - [MapleGlobals](https://github.com/maple-labs/maple-core/wiki/MapleGlobals)
