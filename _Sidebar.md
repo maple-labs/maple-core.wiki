@@ -19,7 +19,7 @@
 - [End-to-End Process Flow Diagrams](https://github.com/maple-labs/maple-core/wiki/End-to-End-Process-Flow-Diagrams)
 - [FundsDistributionToken (FDT)](https://github.com/maple-labs/maple-core/wiki/FundsDistributionToken-(FDT))
 - [ExtendedFDT](https://github.com/maple-labs/maple-core/wiki/ExtendedFDT)
-- [FDT Withdraw Defense Mechanisms](https://github.com/maple-labs/maple-core/wiki/FDT-Withdraw-Defense-Mechanisms)
+- [FDT Exit Defense Mechanisms](https://github.com/maple-labs/maple-core/wiki/FDT-Exit-Defense-Mechanisms)
 - [Pool Accounting](https://github.com/maple-labs/maple-core/wiki/Pool-Accounting)
 - [MapleGlobals](https://github.com/maple-labs/maple-core/wiki/MapleGlobals)
 - [MapleTreasury](https://github.com/maple-labs/maple-core/wiki/MapleTreasury)
