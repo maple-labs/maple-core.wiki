@@ -13,7 +13,7 @@ To cover this, all BPTs are pulled from the StakeLocker. In the example of a USD
 
 In the case where `availableSwapOut >= defaultSuffered`, there will be leftover BPTs that are returned to the StakeLocker, and the LiquidityLocker will be transferred an amount of USDC equal to the difference between the amount recovered from the liquidation and the amount of principal owed on the Loan. 
 
-In the case where `availableSwapOut < defaultSuffered`, this means that the entire amount of BPTs staked to that Pool is burned, and there still is a shortfall, which is passed on to the LPs. This is covered in more depth on this [page](https://github.com/maple-labs/maple-core/wiki/PoolFDT).
+In the case where `availableSwapOut < defaultSuffered`, this means that the entire amount of BPTs staked to that Pool is burned, and there still is a shortfall, which is passed on to the LPs. This is covered in more depth on this [page](https://github.com/maple-labs/maple-core/wiki/ExtendedFDT).
 
 The burning mechanism uses `exitswapExternAmountOut` in Balancer, which is documented in Balancer's documentation [here](https://docs.balancer.finance/api/api#exitswapexternamountout).
 
