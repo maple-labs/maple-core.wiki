@@ -15,7 +15,7 @@ Creating a Loan in Maple requires the following transactions (assuming that the 
 11. `globals.setCalc(address(lateFeeCalc), true);` - Validate LateFeeCalc
 12. `globals.setCalc(address(premiumCalc), true);` - Validate PremiumCalc
 13. `globals.setPriceOracle(WETH, address(wethOracle));` - Set collateralAsset oracle (example: WETH collateral)
-14. `globals.setPriceOracle(USDC, address(usdcOracle));` - Set loanAsset oracle (example: USDC liquidityAsset)
+14. `globals.setPriceOracle(USDC, address(usdcOracle));` - Set liquidityAsset oracle (example: USDC liquidityAsset)
 15. `globals.setCollateralAsset(WETH, true);` - Validate WETH as a collateralAsset
 16. `globals.setLiquidityAsset(USDC, true);` - Validate USDC as a liquidityAsset
 
@@ -23,7 +23,7 @@ Creating a Loan in Maple requires the following transactions (assuming that the 
 1. Create a Loan from the LoanFactory:
 ```
 function createLoan(
-    address loanAsset,
+    address liquidityAsset,
     address collateralAsset,
     address flFactory,
     address clFactory,
@@ -37,7 +37,7 @@ The specs array should be as follows:
 specs[0] = apr (basis points)
 specs[1] = termDays
 specs[2] = paymentIntervalDays
-specs[3] = requestAmount (denominated in loanAsset precision)
+specs[3] = requestAmount (denominated in liquidityAsset precision)
 specs[4] = collateralRatio (basis points)
 ```
 For example:
