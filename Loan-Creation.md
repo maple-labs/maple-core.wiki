@@ -45,7 +45,7 @@ For example:
 uint256[5] memory specs = [500, 180, 30, 1000 * 10 ** 6, 2000];
 address[3] memory calcs = [address(repaymentCalc), address(lateFeeCalc), address(premiumCalc)];
 
-Loan loan = loanFactory.createLoan(address(loanFactory), USDC, WETH, address(flFactory), address(clFactory), specs, calcs);
+Loan loan = loanFactory.createLoan(address(USDC, WETH, address(flFactory), address(clFactory), specs, calcs);
 ```
 
 This would create a Loan with:
