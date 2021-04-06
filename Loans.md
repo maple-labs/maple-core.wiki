@@ -18,14 +18,14 @@ Loans are instantiated from `LoanFactory` contracts, which are whitelisted in `M
 - The terms of the loan are defined.
 - The payment calculators are specified (Used to calculate interest payments, late fees, and premium fees). These are whitelisted in MapleGlobals to ensure no malicious payment calculators are used.
 - The `FundingLockerFactory` and `CollateralLockerFactory` are specified, which are also whitelisted for the same reason as the `LoanFactory`.
-- The Loan is set to `Live` status
+- The Loan is set to `Ready` status
 
 ## Loan Funding
-Once a Loan is instantiated, only validated Pools can fund it, and Loans can have multiple Pools fund their loan. In this stage, Pools lend funds to a Loan by calling `fundLoan`. This moves capital into the `FundingLocker` and mints LoanFDTs to the Pool (held custody in a DebtLocker (TODO: ADD LINK). LoanFDTs are tokens that represent a claim on the principal of the loan plus any interest that gets generated. In order for a Loan to be funded, it must be in the `Live` state.
+Once a Loan is instantiated, only Pools instantiated from allowlisted PoolFactory contracts can fund it, and Loans can have multiple Pools fund their loan. In this stage, Pools lend funds to a Loan by calling `fundLoan`. This moves capital into the `FundingLocker` and mints LoanFDTs to the Pool (held custody in a [DebtLocker](https://github.com/maple-labs/maple-core/wiki/Pool-Claim-Function#debtlockers)). LoanFDTs are tokens that represent a claim on the principal of the loan plus any interest that gets generated. In order for a Loan to be funded, it must be in the `Ready` state.
 
 ## Loan Drawdown
 Once the requested amount of funds have been raised for a given Loan, the Borrower can drawdown against it. They can drawdown any amount that is both above the requested Loan amount, and below the current balance of the `FundingLocker`. When the Borrower calls `drawdown`, the following happens:
-* Loan state is set from `Live` to `Active`
+* Loan state is set from `Ready` to `Active`
 * The required amount of collateral (according to Chainlink oracle prices) that is needed to meet the `collateralRatio` at the time of drawdown is calculated and then transferred from the Borrower to the `CollateralLocker`
 * The treasury fee is paid to `MapleTreasury`, a percentage of the drawdown amount. This is sent from `FundingLocker` to the `MapleTreasury`
 * The investor fee is paid to the lenders, a percentage of the drawdown amount. This is sent from the `FundingLocker` to the `Loan`, to be claimed by lenders.
