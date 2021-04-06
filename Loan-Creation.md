@@ -27,7 +27,7 @@ function createLoan(
     address collateralAsset,
     address flFactory,
     address clFactory,
-    uint256[6] memory specs,
+    uint256[5] memory specs,
     address[3] memory calcs
 )
 ```
@@ -39,11 +39,10 @@ specs[1] = termDays
 specs[2] = paymentIntervalDays
 specs[3] = requestAmount (denominated in loanAsset precision)
 specs[4] = collateralRatio (basis points)
-specs[5] = fundingPeriodDays
 ```
 For example:
 ```
-uint256[6] memory specs = [500, 180, 30, 1000 * 10 ** 6, 2000, 7];
+uint256[5] memory specs = [500, 180, 30, 1000 * 10 ** 6, 2000];
 address[3] memory calcs = [address(repaymentCalc), address(lateFeeCalc), address(premiumCalc)];
 
 Loan loan = loanFactory.createLoan(address(loanFactory), USDC, WETH, address(flFactory), address(clFactory), specs, calcs);
@@ -55,4 +54,3 @@ This would create a Loan with:
 * 30 day interest payment intervals
 * 1000 USDC requested amount
 * 20% collateralized with WETH
-* 7 day funding period, after which lenders can withdraw their funds if they were not drawn down
