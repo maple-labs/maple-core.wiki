@@ -11,7 +11,7 @@ The following diagram outlines the process of:
 7. The Pool claiming interest 
 8. The LP claiming earned interest from the Pool
 
-[Link to high-res diagram](https://user-images.githubusercontent.com/44272939/108921175-f60da180-7603-11eb-9104-e97afce1b10b.png)
+[Link to high-res diagram](https://user-images.githubusercontent.com/44272939/113782224-dfc52c00-96ff-11eb-987f-a82519fb18ca.png)
 
 ## Liquidation
 The following diagram outlines the process of:
