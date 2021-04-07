@@ -5,13 +5,13 @@ In order to maintain consistency between the total value of a Pool and the total
 `liquidityLockerBal + principalOut = fdtTotalSupply + interestSum - poolLosses`
 
 The left side of the equation represents actual ERC-20 balances (using USDC as an example):
-* `liquidityLockerBal` is the current balance of USDC in the LiquidityLocker
-* `principalOut` is the total amount of USDC that has been moved out of the LiquidityLocker to fund active Loans
+* `liquidityLockerBal` is the current balance of USDC in the LiquidityLocker.
+* `principalOut` is the total amount of USDC that has been moved out of the LiquidityLocker to fund active Loans.
 
 The right side of the equation represents the accounting used to account for LP claimable funds
-* `fdtTotalSupply` is equal to the net amount of deposits/withdrawals of USDC that have made by LPs 
-* `interestSum` is the sum of all interest that has been claimed by the Pool since instantiation
-* `poolLosses` is the sum of all losses incurred by the Pool since instantiation. This value is only incremented when a Loan defaults, the maximum of BPTs have been burned, and there is still a shortfall. This concept is covered in more depth on this [page](https://github.com/maple-labs/maple-core/wiki/ExtendedFDT)
+* `fdtTotalSupply` is equal to the net amount of deposits/withdrawals of USDC that have made by LPs.
+* `interestSum` is the sum of all interest that has been claimed by the Pool since instantiation.
+* `poolLosses` is the sum of all losses incurred by the Pool since instantiation. This value is only incremented when a Loan defaults, the maximum of BPTs have been burned, and there is still a shortfall. This concept is covered in more depth on this [page](https://github.com/maple-labs/maple-core/wiki/ExtendedFDT).
 
 Below is an example of how this accounting works for interest payments and BPT shortfalls:
 
