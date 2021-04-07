@@ -8,7 +8,7 @@ This allows a Pool Delegate to:
 - Fund the same Loan multiple times with the same DebtLocker strategy.
 - Fund the same Loan multiple times with different DebtLocker strategies.
 
-When a debtLocker is used to fund a Loan, the LoanFDTs that get minted from that function are held custody in that DebtLocker. 
+When a debtLocker is used to fund a Loan, the LoanFDTs that get minted from that function are held in custody in that DebtLocker. 
 
 It should be noted that in the vast majority of cases, a Loan will only be funded once using one DebtLocker. For launch there will only be one DebtLockerFactory so it can effectively be treated as a constant.
 
