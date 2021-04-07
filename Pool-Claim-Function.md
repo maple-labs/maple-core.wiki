@@ -1,6 +1,6 @@
 ## DebtLockers
 
-DebtLocker contracts are used by Pools to claim funds from Loans and to enable permissioning for triggering Loan liquidations. For the launch of the Maple protocol, there will only be one DebtLockerFactory that will just hold LoanFDTs custody, but the architecture of the protocol allows for different DebtLockerFactory contracts to be validated and integrated to the protocol. DebtLockers have a one to one relationship with Loans, and are kept track of with a mapping in the pool `debtLockers[loan][debtLockerFactory]`.
+DebtLocker contracts are used by Pools to claim funds from Loans and to enable permissioning for triggering Loan liquidations. For the launch of the Maple protocol, there will only be one DebtLockerFactory that will create DebtLockers that just hold LoanFDTs custody, but the architecture of the protocol allows for different DebtLockerFactory contracts to be validated and integrated to the protocol. DebtLockers have a one to one relationship with Loans, and are kept track of with a mapping in the pool `debtLockers[loan][debtLockerFactory]`.
 
 When a Pool Delegate wants to fund a Loan, they call `Pool.fundLoan(address loan, address dlFactory, uint256 amt)`. This function checks if this Loan has already been funded using a DebtLocker from this DebtLockerFactory, if not, it instantiates one. 
 
