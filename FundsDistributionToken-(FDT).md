@@ -28,10 +28,11 @@ ERC-2222 functionality works in the following way:
     claimableFunds = pointsPerShare * tokenBal + pointsCorrection - withdrawnFunds[msg.sender]
     withdrawnFunds[msg.sender] = withdrawnFunds[msg.sender] + claimableFunds
     ```
+- NOTE: There is a `pointsMultiplier` value that is used in these that was omitted for simplicity - its purpose is to multiply `newlyAddedFunds` to a large value to improve precision when dividing by totalSupply. It is divided back out in the `claimableFunds` calculation so it has no effect on values other than precision. 
 
 This functionality accomplishes the following things:
 - Users can only earn funds that have been generated **after they have obtained their FDT balance.**
-- Users earn funds at a rate that is equal to their equity in the contract at any given time, and can fluctuate.
+- Users earn funds at a rate that is proportional to their equity in the contract at any given time, and can fluctuate.
 - Users can transfer FDTs and still claim past earnings, but cannot claim future earnings.
 
 Users change their FDT balance in the following ways for each of the relevant contracts:
