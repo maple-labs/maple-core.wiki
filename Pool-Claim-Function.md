@@ -38,7 +38,7 @@ The Pool also calculates the amounts that are to be registered as principal and 
 
 The Pool then transfers the `poolDelegatePortion` and `stakeLockerPortion` to the PoolDelegate and StakeLocker respectively, and updates StakeLocker FDT accounting.
 
-The Pool also updates the `principalOut` and `interestSum` by `principalClaim` and `interestClaim` and transfers `principalClaim + interestClaim` to the LiquidityLocker.** Note that this is NOT the remaining amount left in the Pool from the claim.** There is some dust that accrues in the portion calculations in the DebtLocker, so to address that, the amounts that are used to update the state variables are used to transfer the funds so that the amounts always stay exactly in sync.
+The Pool also updates the `principalOut` and `interestSum` by `principalClaim` and `interestClaim` and transfers `principalClaim + interestClaim` to the LiquidityLocker. **Note that this is NOT the remaining amount left in the Pool from the claim.** There is some dust that accrues in the portion calculations in the DebtLocker, so to address that, the amounts that are used to update the state variables are used to transfer the funds so that the amounts always stay exactly in sync.
 
 Since `interestSum` was incremented, the PoolFDT accounting also gets updated with `updateFundsRecieved()`. 
 
