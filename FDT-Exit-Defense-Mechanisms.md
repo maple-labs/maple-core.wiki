@@ -1,6 +1,6 @@
 The Maple protocol must have defensive functionality to manage how LPs and Stakers exit Pools and StakeLockers. This is for two reasons:
 
-- Profit is earned in large discreet chunks (interest payments) rather than a steady stream of income, so short term exploits of the interest distribution mechanism must be avoided.
+- Profit is earned in large discreet chunks (interest payments) rather than a steady stream of income, so short-term exploits of the interest distribution mechanism must be avoided.
 - Defaults will incur losses for LP and Stakers, so premature withdrawals to avoid losses must be avoided.
 
 To combat this, the Maple protocol uses two mechanisms:
@@ -42,7 +42,7 @@ function isWithdrawAllowed(uint256 withdrawCooldown, IGlobals globals) public vi
 ```
 
 This handles four scenarios: 
-1. **Pre-Cooldown:** `withdrawCooldown` is not set, so `block.timestamp + globals.lpCooldownPeriod() > globals.lpWithdrawWindow()` (returns false)
+1. **Pre-Cooldown:** `withdrawCooldown` is not set, so `block.timestamp - globals.lpCooldownPeriod() > globals.lpWithdrawWindow()` (returns false)
 2. **During Cooldown:** `withdrawCooldown + globals.lpCooldownPeriod() > block.timestamp`, so there is an overflow, making LHS > RHS (returns false) 
 3. **Withdraw Window:** `block.timestamp - (withdrawCooldown + globals.lpCooldownPeriod()) <= globals.lpWithdrawWindow()` this is true, (returns true)
 4. **After Withdraw Window:** `block.timestamp - (withdrawCooldown + globals.lpCooldownPeriod())` is now greater than `globals.lpWithdrawWindow()` (returns false)
@@ -85,7 +85,7 @@ function isUnstakeAllowed(address from) public view returns (bool) {
 ```
 
 This handles four scenarios: 
-1. **Pre-Cooldown:** `unstakeCooldown` is not set, so `block.timestamp + globals.stakerCooldownPeriod() > globals.stakerUnstakeWindow()` (returns false)
+1. **Pre-Cooldown:** `unstakeCooldown` is not set, so `block.timestamp - globals.stakerCooldownPeriod() > globals.stakerUnstakeWindow()` (returns false)
 2. **During Cooldown:** `unstakeCooldown + globals.stakerCooldownPeriod() > block.timestamp`, so there is an overflow, making LHS > RHS (returns false) 
 3. **Unstake Window:** `block.timestamp - (unstakeCooldown + globals.stakerCooldownPeriod()) <= globals.stakerUnstakeWindow()` this is true, (returns true)
 4. **After Unstake Window:** `block.timestamp - (unstakeCooldown + globals.stakerCooldownPeriod())` is now greater than `globals.stakerUnstakeWindow()` (returns false)
