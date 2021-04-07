@@ -24,7 +24,7 @@ The `interestSum` accounting works in the exact same way as the typical FDT outl
 
 In order to account for losses, FDT functionality was mirrored.
 
-- A users recognizable loss is defined by the following equation:
+- A user's recognizable loss is defined by the following equation:
 
     `loss = lossesPerShare * tokenBal + lossCorrection - recognizedLosses`
 
@@ -36,7 +36,7 @@ In order to account for losses, FDT functionality was mirrored.
 
 - Whenever a loss occurs in the Pool, `updateLossesReceived()` gets called and the `lossesPerShare` increases according to this equation:
 
-    `pointsPerShare = pointsPerShare + newlyAddedFunds / totalSupply`
+    `lossesPerShare = lossesPerShare + newlyLostFunds / totalSupply`
 
 - Whenever a user recognizes losses, `recognizeLosses()` gets called and their `recognizedLosses` gets updated according to this equation:
 
