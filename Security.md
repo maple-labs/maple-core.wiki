@@ -24,8 +24,9 @@ In the event of an oracle outage, all transactions requesting asset prices will 
 
 ## Security Multisig
 In the event of a protocol exploit, two multisigs are available to use. The first is the security multisig, which has the following capabilities (outside of oracles):
+* Pause `LoanFactory.createLoan()` - prevents the creation of new Loans (and dedicated Lockers) (only if Governor grants permission to the multisig in advance)
 * Pause `Loan.fundLoan()` - prevents new capital from entering Loans (only if Borrower grants permission to the multisig in advance)
-* Pause `Pool.setLiquidityCap()` - prevents new capital from entering Pools (only if Pool Delegate grants permission to the multisig in advance)
+* Pause `PoolFactory.createPool()` - prevents the creation of new Pools (and dedicated Lockers) (only if Governor grants permission to the multisig in advance)
 * Pause `StakeLocker.stake()` - prevents new capital from entering StakeLocker (only if Pool Delegate grants permission to the multisig in advance)
 
 ## Emergency Multisig
