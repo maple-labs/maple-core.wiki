@@ -1,4 +1,4 @@
-PoolDelegates can perform the following actions on Pools:
+PoolDelegates can perform the following actions on Pools (with the exception of `setLiquidityCap`, which can also be called by a Pool Admin):
 
 - `setLiquidityCap` - Cap on amount of liquidity allowed in Pool, if set to zero stops all deposits.
 - `setLockupPeriod` - Can only be lowered after instantiation.
