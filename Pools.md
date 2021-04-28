@@ -8,8 +8,8 @@ Liquidity Providers provide capital to the Pool. The capital is then applied to 
 
 Liquidity Providers are able to perform the following actions:
 - `approve`: Approve contracts to use a certain amount of PoolFDTs.
-- `increaseAllowance `: Increase contracts allowance to use PoolFDTs.
-- `decreaseAllowance `: Decrease contracts allowance  to use PoolFDTs.
+- `increaseAllowance` : Increase contracts allowance to use PoolFDTs.
+- `decreaseAllowance` : Decrease contracts allowance  to use PoolFDTs.
 - `deposit`: Deposits funds (e.g. USDC) into the Pool (funds are actually held in the LiquidityLocker).
 - `intendToWithdraw`: Starts withdraw cooldown for user.
 - `cancelWithdraw`: Cancels withdraw cooldown for user, allowing them to accept inbound transfers of PoolFDTs.
