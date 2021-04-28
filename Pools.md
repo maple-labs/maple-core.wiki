@@ -22,8 +22,8 @@ Stakers stake MPL/USDC Balancer Pool Tokens (BPTs) into the StakeLocker. This ac
 
 Stakers are able to perform the following actions:
 - `approve`: Approve contracts to use a certain amount of StakeLockerFDTs.
-- `increaseAllowance `: Increase contracts allowance to use StakeLockerFDTs.
-- `decreaseAllowance `: Decrease contracts allowance  to use StakeLockerFDTs.
+- `increaseAllowance` : Increase contracts allowance to use StakeLockerFDTs.
+- `decreaseAllowance` : Decrease contracts allowance  to use StakeLockerFDTs.
 - `stake`: Deposits BPTs into the StakeLocker.
 - `intendToUnstake`: Starts unstake cooldown for user.
 - `cancelUnstake`: Cancels unstake cooldown for user, allowing them to accept inbound transfers of PoolFDTs.
