@@ -34,10 +34,12 @@ Stakers are able to perform the following actions:
 ## Pool Delegates
 Pool Delegates are in charge of managing the Pool's liquidity in a way that will earn an attractive yield. In order to open a Pool, a Pool Delegate must first be whitelisted by the MapleDAO address. After that, they must stake at least the minimum amount of BPTs required to meet the level of Pool coverage specified by MapleDAO. Once the Pool has been finalized, the Pool Delegate can start earning a portion of the interest earned using the capital from the LiquidityLocker.
 
-Pool Delegates are able to perform the following actions:
+Pool Delegates are able to perform the following actions (with the exception of `claim`, which can also be called by a Pool Admin):
 - `finalize`: Finalize Pool so LPs can deposit funds
 - `fundLoan`: Moves liquidity out of LiquidityLocker and into an active loan
+- `triggerDefault`: Liquidate a loan (more detail on this [here](https://github.com/maple-labs/maple-core/wiki/Loans#liquidations))
 - `claim`: Claim any funds received from a Loan (interest, principal, fees, excess, liquidatedAmount) (more detail on this [here](https://github.com/maple-labs/maple-core/wiki/Pool-Claim-Function))
+- `deactivate`: Deactivates to Pool, permanently shutting it down.
 - Admin actions (more detail on this [here](https://github.com/maple-labs/maple-core/wiki/PoolDelegate-Admin-Actions))
 
 Below is a high level overview diagram of where funds move and which actors are responsible.
