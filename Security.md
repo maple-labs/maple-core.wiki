@@ -22,13 +22,18 @@ Once all smart contracts are deployed to mainnet, a smart contract monitoring sy
 ## Chainlink Oracle Wrapper
 In the event of an oracle outage, all transactions requesting asset prices will be reverted. This behaviour will immediately be reported through the smart contract monitoring tool. To address the issue, the Security Multisig can temporarily provide a manual override on the oracle price for a given asset.
 
-## Security Multisig
-In the event of a protocol exploit, two multisigs are available to use. The first is the security multisig, which has the following capabilities (outside of oracles):
-* Pause `LoanFactory.createLoan()` - prevents the creation of new Loans (and dedicated Lockers) (only if Governor grants permission to the multisig in advance)
-* Pause `Loan.fundLoan()` - prevents new capital from entering Loans (only if Borrower grants permission to the multisig in advance)
-* Pause `PoolFactory.createPool()` - prevents the creation of new Pools (and dedicated Lockers) (only if Governor grants permission to the multisig in advance)
-* Pause `StakeLocker.stake()` - prevents new capital from entering StakeLocker (only if Pool Delegate grants permission to the multisig in advance)
+### Emergencies
+In the event of a protocol or contract exploit, two emergency fallbacks exist.
+
+## Factory, Pool, and Loan Admins
+The first is various admin accounts, which have the following abilities (outside of oracles):
+* Pause [`LoanFactory.createLoan()`](https://github.com/maple-labs/maple-core/blob/develop/contracts/LoanFactory.sol#L76) - prevents the creation of new Loans (and dedicated Lockers) (only if Governor grants permission to such an admin in advance)
+* Pause [`Loan.fundLoan()`](https://github.com/maple-labs/maple-core/blob/develop/contracts/Loan.sol#L315) - prevents new capital from entering Loans (only if Borrower grants permission to such an admin in advance)
+* Pause [`PoolFactory.createPool()`](https://github.com/maple-labs/maple-core/blob/develop/contracts/PoolFactory.sol#L62) - prevents the creation of new Pools (and dedicated Lockers) (only if Governor grants permission to such an admin in advance)
+* Pause [`StakeLocker.stake()`](https://github.com/maple-labs/maple-core/blob/develop/contracts/StakeLocker.sol#L164) - prevents new capital from entering StakeLocker (only if the Pool Delegate grants permission to such an admin in advance)
+
+Once again, it is highly encouraged that such admin accounts are multisig wallets.
 
 ## Emergency Multisig
-In the case of a more serious exploit where immediate emergency action must be taken to prevent a loss of funds, the emergency multisig can be used. This multisig has the simple ability to call `setProtocolPause`, which sets `Globals.protocolPaused()` to `true`, which stops all external facing functions in the Maple protocol besides ERC-20 `transfer` and `transferFrom`. It is acknowledged that this is a highly powerful feature, so once the protocol is deemed to be in a stable and safe state, the `admin` of `Globals` will be set from the Emergency Multisig to `address(0)`, after which it cannot be added back.
+In the case of a more serious exploit where immediate emergency action must be taken to prevent a loss of funds, the Global Admin can step in. This account (which will be a multisig wallet from the start) has the simple ability to call [`setProtocolPause`](https://github.com/maple-labs/maple-core/blob/develop/contracts/MapleGlobals.sol#L192), which sets [`Globals.protocolPaused()`](https://github.com/maple-labs/maple-core/blob/develop/contracts/MapleGlobals.sol#L37) to `true`, which stops all external facing functions in the Maple protocol, besides ERC-20 `transfer` and `transferFrom` functionality. It is acknowledged that this is a highly powerful feature, so once the protocol is deemed to be in a stable and safe state, the `globalAdmin` of `Globals` will be set to `address(0)`, by the Governor, after which it cannot be added back.
 
