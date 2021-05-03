@@ -16,7 +16,7 @@ Borrowers are institutions that want to borrow capital from the Maple protocol. 
 The Governor is a multisig wallet that will progress to be a token-governed DAO contract. The Governor controls administrative functions in the protocol, such as managing MapleTreasury and adjusting parameters in MapleGlobals. 
 
 ## Security Multisig
-The Security Multisig is a separate multisig that is only dedicated to protocol security/disaster management. It has permission to pause certain functionality in the protocol, such as the creation of new Loans.
+The Security Multisig is a separate [account](https://github.com/maple-labs/maple-core/blob/develop/contracts/MapleGlobals.sol#L23) that is only dedicated to protocol security/disaster management. It has permission to [pause](https://github.com/maple-labs/maple-core/blob/develop/contracts/MapleGlobals.sol#L192) certain functionality in the protocol, such as [the creation of new Loans](https://github.com/maple-labs/maple-core/blob/develop/contracts/LoanFactory.sol#L83).
 
 ## Emergency Multisig
 The Emergency Multisig is a third multisig that has the capability to call one function that can pause every function in the entire protocol. This is only to be used in the case of a drastic DeFi exploit, during which an action must be taken to stop the attack. This permission will eventually be revoked once the protocol reaches a steady safe state.
