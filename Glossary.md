@@ -1,7 +1,7 @@
 ## Smart Contracts
-* `LoanLib`: Library that performs calculations for Loan
-* `PoolLib`: Library that performs calculations for Pool
-* `Util`: Library that calculates minAmount for Uniswap trades
+* `LoanLib`: External library that performs calculations for Loan
+* `PoolLib`: External library that performs calculations for Pool
+* `Util`: External library that calculates `minAmount` for Uniswap trades
 * `SafeMathInt`: SafeMath
 * `SafeMathUint`: SafeMath
 * `ChainlinkOracle`: Wrapper for Chainlink oracles that allows for manual price overrides
@@ -9,6 +9,7 @@
 * `BasicFDT`: Basic FDT implementation for revenue, abstract
 * `ExtendedFDT`: Extension of FDT that accounts for losses, abstract
 * `FDT`: ERC-2222 token for distributing funds to token holders
+* `LoanFDT`: Loan inheritance of ExtendedFDT
 * `PoolFDT`: Pool inheritance of ExtendedFDT
 * `StakeLockerFDT`: StakeLocker inheritance of ExtendedFDT
 * `CollateralLocker`: Holds custody of collateral for loans
@@ -31,7 +32,8 @@
 * `RepaymentCalc`: Calculates payments for Loans
 * `StakeLocker`: Holds custody of staked MPL/loanAsset BPTs, to be used to burn and recover loanAsset in the case of a shortfall after liquidation during a default
 * `StakeLockerFactory`: Deploys StakeLockers
-* `StakingRewards`: Fork of SNX liquidity mining contract, to be used to reward LPs with MPL
+* `MplRewards`: Fork of SNX liquidity mining contract, to be used to reward LPs with MPL
+* `MplRewardsFactory`: Deploys MplRewards contracts
 
 ## Terminology/Variables
 ### Tokens
@@ -77,7 +79,7 @@
 * `governor`: Governor is responsible for management of global Maple variables
 * `mpl`: Maple Token is the ERC-2222 token for the Maple protocol
 * `mapleTreasury`: Maple Treasury is the Treasury which all fees pass through for conversion, prior to distribution
-* `admin`: Admin of the whole network, has the power to switch off/on the functionality of entire protocol
+* `globalAdmin`: Admin of the whole network, has the power to switch off/on the functionality of entire protocol
 * `defaultGracePeriod`: Represents the amount of time a borrower has to make a missed payment before a default can be triggered
 * `swapOutRequired`: Represents minimum amount of Pool cover that a Pool Delegate has to provide before they can finalize a Pool
 * `unstakeDelay`: Parameter for unstake delay with relation to StakeLocker withdrawals
@@ -90,7 +92,7 @@
 * `stakerUnstakeWindow`:  Window of time (in secs) after `stakerCooldownPeriod` that a user has to withdraw before their intent to unstake  is invalidated
 * `lpWithdrawWindow`: Window of time (in secs) after `lpCooldownPeriod` that a user has to withdraw before their intent to withdraw is invalidated
 * `maxSwapSlippage`: Maximum amount of slippage for Uniswap transactions
-* `protocolPaused`: Switch to pausedthe functionality of the entire protocol
+* `protocolPaused`: Switch to paused the functionality of the entire protocol
 * `isValidLoanAsset`: Mapping of valid loanAssets
 * `isValidCollateralAsset`: Mapping of valid collateralAssets
 * `validCalcs`: Mapping of valid calculator contracts
