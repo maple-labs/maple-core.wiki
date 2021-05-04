@@ -22,7 +22,7 @@ Once all smart contracts are deployed to mainnet, a smart contract monitoring sy
 ## Chainlink Oracle Wrapper
 In the event of an oracle outage, all transactions requesting asset prices will be reverted. This behaviour will immediately be reported through the smart contract monitoring tool. To address the issue, the Security Multisig can temporarily provide a manual override on the oracle price for a given asset.
 
-### Emergencies
+# Emergencies
 In the event of a protocol or contract exploit, two emergency fallbacks exist.
 
 ## Factory, Pool, and Loan Admins
