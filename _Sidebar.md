@@ -17,12 +17,21 @@
 - [Pool Creation](https://github.com/maple-labs/maple-core/wiki/Pool-Creation)
 - [Loan Creation](https://github.com/maple-labs/maple-core/wiki/Loan-Creation)
 - [End-to-End Process Flow Diagrams](https://github.com/maple-labs/maple-core/wiki/End-to-End-Process-Flow-Diagrams)
-- [FundsDistributionToken (FDT)](https://github.com/maple-labs/maple-core/wiki/FundsDistributionToken-(FDT))
+- [FundsDistributionToken (FDT, ERC-2222)](https://github.com/maple-labs/maple-core/wiki/FundsDistributionToken-(FDT,-ERC2222))
 - [ExtendedFDT](https://github.com/maple-labs/maple-core/wiki/ExtendedFDT)
 - [FDT Exit Defense Mechanisms](https://github.com/maple-labs/maple-core/wiki/FDT-Exit-Defense-Mechanisms)
+- [Custodial Ownership (ERC-2258)](https://github.com/maple-labs/maple-core/wiki/Custodial-Ownership-(ERC2258))
 - [Pool Delegate Admin Actions](https://github.com/maple-labs/maple-core/wiki/PoolDelegate-Admin-Actions)
 - [Pool Accounting](https://github.com/maple-labs/maple-core/wiki/Pool-Accounting)
 - [Pool Claim Function](https://github.com/maple-labs/maple-core/wiki/Pool-Claim-Function)
 - [MapleGlobals](https://github.com/maple-labs/maple-core/wiki/MapleGlobals)
 - [MapleTreasury](https://github.com/maple-labs/maple-core/wiki/MapleTreasury)
 - [MplRewards](https://github.com/maple-labs/maple-core/wiki/MplRewards)
+
+
+
+***
+
+<p align="center">
+  <img src="https://maple.finance/static/logo-52b94a65fa2c9a7c9ede3cb978b2408f.png" height="60" />
+</p>
