@@ -9,7 +9,7 @@
 * `BasicFDT`: Basic FDT implementation for revenue, abstract
 * `ExtendedFDT`: Extension of FDT that accounts for losses, abstract
 * `FDT`: ERC-2222 token for distributing funds to token holders
-* `LoanFDT`: Loan inheritance of ExtendedFDT
+* `LoanFDT`: Loan inheritance of BasicFDT
 * `PoolFDT`: Pool inheritance of ExtendedFDT
 * `StakeLockerFDT`: StakeLocker inheritance of ExtendedFDT
 * `CollateralLocker`: Holds custody of collateral for loans
