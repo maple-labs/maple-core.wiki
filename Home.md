@@ -18,7 +18,7 @@
 - [Loan Creation](https://github.com/maple-labs/maple-core/wiki/Loan-Creation)
 - [End-to-End Process Flow Diagrams](https://github.com/maple-labs/maple-core/wiki/End-to-End-Process-Flow-Diagrams)
 - [FundsDistributionToken (FDT, ERC-2222)](https://github.com/maple-labs/maple-core/wiki/FundsDistributionToken-(FDT,-ERC2222))
-- [Custodial Ownership (ERC-2258)]()
+- [Custodial Ownership (ERC-2258)](https://github.com/maple-labs/maple-core/wiki/Custodial-Ownership-(ERC2258))
 - [ExtendedFDT](https://github.com/maple-labs/maple-core/wiki/ExtendedFDT)
 - [FDT Exit Defense Mechanisms](https://github.com/maple-labs/maple-core/wiki/FDT-Exit-Defense-Mechanisms)
 - [Pool Delegate Admin Actions](https://github.com/maple-labs/maple-core/wiki/PoolDelegate-Admin-Actions)
