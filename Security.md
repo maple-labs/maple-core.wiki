@@ -17,7 +17,7 @@ The Maple protocol will be undergoing a full scope protocol audit with external 
 Once the audits from Peckshield were complete, a two-week dedicated internal audit was performed by the smart contracts team.
 
 ## Code Arena Competition
-After both the external audits and the internal audit were finished, maple-core and maple-token were audited by Code Arena. The report from that audit competition can be found [here](https://code423n4.com/reports/2021-04-maple/).
+After both the external audits and the internal audit were finished, `maple-core` and `maple-token` were audited by [Code Arena](https://code423n4.com/). The report from that audit competition can be found here: [Code Arena April 2021 Audit](https://code423n4.com/reports/2021-04-maple/).
 
 ## HEVM Simulation
 A full end-to-end simulation of various outcomes of the first three months of protocol launch was performed using HEVM. Financial outcomes were modeled for specific scenarios and were compared to financial models from the Finance team and were found to match exactly.
