@@ -10,11 +10,17 @@ The Maple protocol has extensive testing of all functionality, using [HEVM](http
 The Maple protocol will be undergoing a full scope protocol audit with external auditors [Dedaub](https://www.dedaub.com/) and [Peckshield](https://peckshield.com/en). The final reports from these audits are posted below:
 - [Dedaub-Audit-Report-Maple-Core.pdf](https://github.com/maple-labs/maple-core/files/6255279/Dedaub-Audit-Report-Maple-Core.pdf)
 - [Dedaub-Audit-Report-MPL-ERC20.pdf](https://github.com/maple-labs/maple-core/files/6255280/Dedaub-Audit-Report-MPL-ERC20.pdf)
-- [PeckShield-Audit-Report-Maple-Core.pdf](https://github.com/maple-labs/maple-core/files/6255281/PeckShield-Audit-Report-Maple-Core.pdf)
+- [PeckShield-Audit-Report-Maple-Core.pdf](https://github.com/maple-labs/maple-core/files/6423601/PeckShield-Audit-Report-Maple-v1.0.1.pdf)
 - [PeckShield-Audit-Report-MPL-ERC20.pdf](https://github.com/maple-labs/maple-core/files/6255282/PeckShield-Audit-Report-MPL-ERC20.pdf)
 
+## Internal Audit
+Once the audits from Peckshield were complete, a two-week dedicated internal audit was performed by the smart contracts team.
+
 ## Code Arena Competition
-After audits are conducted and all necessary changes have been made to the smart contracts, the protocol will be made public and will be submitted for a [Code Arena](https://code423n4.com/) competition.
+After both the external audits and the internal audit were finished, maple-core and maple-token were audited by Code Arena. The report from that audit competition can be found [here](https://code423n4.com/reports/2021-04-maple/).
+
+## HEVM Simulation
+A full end-to-end simulation of various outcomes of the first three months of protocol launch was performed using HEVM. Financial outcomes were modeled for specific scenarios and were compared to financial models from the Finance team and were found to match exactly.
 
 ## Smart Contract Monitoring System
 Once all smart contracts are deployed to mainnet, a smart contract monitoring system will be used to immediately identify any suspicious/malicious behaviour against the protocol. The team is still evaluating which product to use for this, but [Tenderly](https://tenderly.co/) will probably be used.
