@@ -41,3 +41,138 @@ Users change their FDT balance in the following ways for each of the relevant co
 - StakeLocker: `mint` FDTs on `stake`, `transfer`, `burn` FDTs on `unstake`
 - Pool: `mint` PoolFDTs on `deposit`, `transfer`, `burn` PoolFDTs on `withdraw`
 
+Below is an example with multiple users that outlines how FDT functionality works in more detail
+```
+user1, user2, user3, user4, user5 all deposit 1000 USDC
+(pointsCorrection is zero for all)
+
+totalSupplyFDT     = 5000
+liquidityLockerBal = 5000 USDC
+prinicipalOut      = 0 USDC
+interestSum        = 0 USDC
+
+*************************************
+*** Pool funds loan for 1000 USDC ***
+*************************************
+
+totalSupplyFDT     = 5000
+liquidityLockerBal = 4000 USDC
+prinicipalOut      = 1000 USDC
+interestSum        = 0 USDC
+
+************************************************
+*** Pool claims interest payment of 100 USDC ***
+************************************************
+
+totalSupplyFDT     = 5000
+liquidityLockerBal = 4100 USDC
+prinicipalOut      = 1000 USDC
+interestSum        = 100 USDC
+pointsPerShare     = 100 / 5000 USDC
+                   = 0.02
+
+*********************************
+*** User1 withdraws all funds ***
+*********************************
+
+claimableFunds = tokenBal + pointsPerShare * tokenBal + pointsCorrection
+               = 1000 + 0.02 * 1000 + 0
+               = 1020
+
+totalSupplyFDT     = 4000
+liquidityLockerBal = 3080 USDC
+prinicipalOut      = 1000 USDC
+interestSum        = 80 USDC
+pointsPerShare     = 0.02 (doesn't change)
+
+*********************************
+*** User2 withdraws all funds ***
+*********************************
+
+claimableFunds = tokenBal + pointsPerShare * tokenBal + pointsCorrection
+               = 1000 + 0.02 * 1000 - 0
+               = 1020
+
+totalSupplyFDT     = 3000
+liquidityLockerBal = 2060 USDC
+prinicipalOut      = 1000 USDC
+interestSum        = 60 USDC
+pointsPerShare     = 0.02  
+
+*******************************************
+*** User6 deposits 1000 USDC (new user) ***
+*******************************************
+
+totalSupplyFDT     = 4000
+liquidityLockerBal = 3060 USDC
+prinicipalOut      = 1000 USDC
+interestSum        = 60 USDC
+pointsPerShare     = 0.02
+pointsCorrection   = 0 - 0.02 * 1000
+                   = -20
+
+*********************************
+*** User6 withdraws 1000 USDC ***
+*********************************
+  
+claimableFunds = tokenBal + pointsPerShare * tokenBal + pointsCorrection
+               = 1000 + 0.02 * 1000 + (-20)
+               = 1000 (no interest, only principal)
+
+totalSupplyFDT     = 3000
+liquidityLockerBal = 2060 USDC
+prinicipalOut      = 1000 USDC
+interestSum        = 60 USDC
+pointsPerShare     = 0.02  
+
+*******************************************
+*** User7 deposits 1000 USDC (new user) ***
+*******************************************
+
+totalSupplyFDT     = 4000
+liquidityLockerBal = 3060 USDC
+prinicipalOut      = 1000 USDC
+interestSum        = 60 USDC
+pointsPerShare     = 0.02
+pointsCorrection   = 0 - 0.02 * 1000
+                   = -20
+
+************************************************
+*** Pool claims interest payment of 100 USDC ***
+************************************************
+
+totalSupplyFDT     = 4000
+liquidityLockerBal = 3160 USDC
+prinicipalOut      = 1000 USDC
+interestSum        = 160 USDC
+pointsPerShare     = 0.02 + 100/4000
+                   = 0.045
+
+*********************************
+*** User7 withdraws 1000 USDC ***
+*********************************
+  
+claimableFunds = tokenBal + pointsPerShare * tokenBal + pointsCorrection
+               = 1000 + 0.045 * 1000 + (-20)
+               = 1025 (principal + 25 interest earned since being in pool)
+
+totalSupplyFDT     = 3000
+liquidityLockerBal = 2135 USDC
+prinicipalOut      = 1000 USDC
+interestSum        = 135 USDC
+pointsPerShare     = 0.045 
+
+*********************************
+*** User3 withdraws 1000 USDC ***
+*********************************
+  
+claimableFunds = tokenBal + pointsPerShare * tokenBal + pointsCorrection
+               = 1000 + 0.045 * 1000
+               = 1045 (principal + 20 first interest + 25 second interest)
+
+totalSupplyFDT     = 2000
+liquidityLockerBal = 1090 USDC
+prinicipalOut      = 1000 USDC
+interestSum        = 90 USDC
+pointsPerShare     = 0.045 
+```
