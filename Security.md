@@ -43,3 +43,5 @@ Once again, it is highly encouraged that such admin accounts are multisig wallet
 ## Emergency Multisig
 In the case of a more serious exploit where immediate emergency action must be taken to prevent a loss of funds, the Global Admin can step in. This account (which will be a multisig wallet from the start) has the simple ability to call [`setProtocolPause`](https://github.com/maple-labs/maple-core/blob/develop/contracts/MapleGlobals.sol#L192), which sets [`Globals.protocolPaused()`](https://github.com/maple-labs/maple-core/blob/develop/contracts/MapleGlobals.sol#L37) to `true`, which stops all external facing functions in the Maple protocol, besides ERC-20 `transfer` and `transferFrom` functionality. It is acknowledged that this is a highly powerful feature, so once the protocol is deemed to be in a stable and safe state, the `globalAdmin` of `Globals` will be set to `address(0)`, by the Governor, after which it cannot be added back.
 
+## Upgradeability (TODO)
+
