@@ -39,7 +39,7 @@ Pool Delegates are able to perform the following actions (with the exception of 
 - `fundLoan`: Moves liquidity out of LiquidityLocker and into an active loan
 - `triggerDefault`: Liquidate a loan (more detail on this [here](https://github.com/maple-labs/maple-core/wiki/Loans#liquidations))
 - `claim`: Claim any funds received from a Loan (interest, principal, fees, excess, liquidatedAmount) (more detail on this [here](https://github.com/maple-labs/maple-core/wiki/Pool-Claim-Function))
-- `deactivate`: Deactivates to Pool, permanently shutting it down.
+- `deactivate`: Deactivates the Pool, permanently shutting it down.
 - Admin actions (more detail on this [here](https://github.com/maple-labs/maple-core/wiki/PoolDelegate-Admin-Actions))
 
 Below is a high level overview diagram of where funds move and which actors are responsible.
