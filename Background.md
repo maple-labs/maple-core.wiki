@@ -27,10 +27,10 @@ For Pool Delegates, Maple is a **vehicle to attract funding and earn performance
 
 **Pool Delegates** are responsible for managing each pool. They perform diligence and agree terms with Borrowers through smart contract technology. Pool Delegates are required to stake MPL-USDC 50-50 BPTs in their Pool to cover defaults, aligning their incentives with Liquidity Providers.
 
-**Borrowers** request capital from the platform by creating a Loan Vault (which holds collateral and receives funding) and inputting requested loan terms. Once these terms are agreed with a Pool Delegate, Borrowers can withdraw the requested funds for a fixed term, at a fixed rate, and at a fixed collateralisation level.
+**Borrowers** request capital from the platform by creating a Loan (which holds collateral and receives funding) and inputting requested loan terms. Once these terms are agreed with a Pool Delegate, Borrowers can withdraw the requested funds for a fixed term, at a fixed rate, and at a fixed collateralization level.
 
 Holders of the Maple Token (MPL) participate in the following ways:
 
-* Passive MPL Holders earn a portion of establishment fees
-* Savvy MPL Holders can earn additional yield by selecting Liquidity Pools to stake. Staking MPL-USDC 50-50 BPTs provides a reserve covering loan defaults in return for a share of the ongoing fees
-* As Maple moves towards full decentralization, MPL Holders will be able to submit proposals and vote on changes such as adding Pool Delegates and adjusting fees and staking parameters
+* Passive MPL Holders earn a portion of establishment fees.
+* Savvy MPL Holders can earn additional yield by selecting Liquidity Pools to stake. Staking MPL-USDC 50-50 BPTs provides a reserve covering loan defaults in return for a share of the ongoing fees.
+* As Maple moves towards full decentralization, MPL Holders will be able to submit proposals and vote on changes such as adding Pool Delegates and adjusting fees and staking parameters.
