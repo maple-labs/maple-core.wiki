@@ -23,7 +23,7 @@ After both the external audits and the internal audit were finished, `maple-core
 A full end-to-end simulation of various outcomes of the first three months of protocol launch was performed using HEVM. Financial outcomes were modeled for specific scenarios and were compared to financial models from the Finance team and were found to match exactly.
 
 ## Smart Contract Monitoring System
-Once all smart contracts are deployed to mainnet, a smart contract monitoring system will be used to immediately identify any suspicious/malicious behaviour against the protocol. The team is still evaluating which product to use for this, but [Tenderly](https://tenderly.co/) will probably be used.
+All smart contracts on mainnet are monitored using [OpenZeppelin Defender](https://openzeppelin.com/defender/), integrated with PagerDuty emergency response notifications and Discord webhooks for severe and informational alerts respectively.
 
 ## Chainlink Oracle Wrapper
 In the event of an oracle outage, all transactions requesting asset prices will be reverted. This behaviour will immediately be reported through the smart contract monitoring tool. To address the issue, the Security Multisig can temporarily provide a manual override on the oracle price for a given asset.
