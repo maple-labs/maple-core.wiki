@@ -1,7 +1,7 @@
 ## Borrower - Creating a Loan
 Creating a Loan in Maple requires the following transactions (assuming that the Maple protocol is in a fresh, newly deployed state).
 
-### Governor Transactions (all one-time transactions, prerequisite to the creation of a Pool)
+### Governor Transactions (all one-time transactions, prerequisite to the creation of a Loan)
 1. Deploy LoanFactory
 2. Deploy CollateralLockerFactory
 3. Deploy FundingLockerFactory
