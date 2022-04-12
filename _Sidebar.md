@@ -7,7 +7,7 @@
 
 # Core Concepts
 - [Pools](https://github.com/maple-labs/maple-core/wiki/Pools)
-- [LoanV1](https://github.com/maple-labs/maple-core/wiki/Loans)
+- [LoanV1](https://github.com/maple-labs/maple-core/wiki/LoanV1)
 - [LoanV2](https://github.com/maple-labs/loan/wiki) (separate wiki)
 - [MPL Token](https://github.com/maple-labs/maple-core/wiki/MPL-Token)
 - [Staking](https://github.com/maple-labs/maple-core/wiki/Staking)
