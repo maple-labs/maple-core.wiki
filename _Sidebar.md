@@ -10,7 +10,7 @@
 - [LoanV1](https://github.com/maple-labs/maple-core/wiki/LoanV1)
 - [LoanV2](https://github.com/maple-labs/loan/wiki) (separate wiki)
 - [MPL Token](https://github.com/maple-labs/maple-core/wiki/MPL-Token)
-- [Staking](https://github.com/maple-labs/maple-core/wiki/Staking)
+- [Pool Cover](https://github.com/maple-labs/maple-core/wiki/Staking)
 - [Lockers](https://github.com/maple-labs/maple-core/wiki/Lockers)
 - [Oracles](https://github.com/maple-labs/maple-core/wiki/Oracles)
 
