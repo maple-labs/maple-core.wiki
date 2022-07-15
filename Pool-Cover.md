@@ -7,7 +7,7 @@ When a default occurs in a Loan, all the collateral in the CollateralLocker corr
 To cover this, all BPTs are pulled from the StakeLocker. In the example of a USDC Loan, the minimum amount needed is calculated using the following logic:
 
 1. Calculating the total available swapOut amount in the stakeLocker (denominated in USDC)
-2. Calculating the maximum allowed swapOut amount of the Balancer pool (done by multiplying the current USDC supply present in the Balancer pool by the `MAX_OUT_RATIO` constant in Balancer, which is 1/3 of the current USDC supply)
+2. Calculating the maximum allowed swapOut amount of the Balancer pool (done by multiplying the current USDC supply present in the Balancer pool by the `MAX_OUT_RATIO` constant in Balancer, which is 1/3 of the current USDC supply, covered in their documentation [here](https://docs.balancer.fi/v/v1/core-concepts/protocol/limitations))
 3. Using the minimum between these two values, `availableSwapOut`
 4. Using the minimum between `availableSwapOut` and `defaultSuffered`
 
@@ -15,6 +15,6 @@ In the case where `availableSwapOut >= defaultSuffered`, there will be leftover 
 
 In the case where `availableSwapOut < defaultSuffered`, this means that the entire amount of BPTs staked to that Pool is burned, and there still is a shortfall, which is passed on to the LPs. This is covered in more depth on this [page](https://github.com/maple-labs/maple-core/wiki/ExtendedFDT).
 
-The burning mechanism uses `exitswapExternAmountOut` in Balancer, which is documented in Balancer's documentation [here](https://docs.balancer.finance/api/api#exitswapexternamountout).
+The burning mechanism uses `exitswapExternAmountOut` in Balancer, which is documented in Balancer's documentation [here](https://docs.balancer.fi/v/v1/api/api#exitswapexternamountout).
 
 Essentially, the burning mechanism burns a number of BPTs and pulls out an amount of an asset from one side of the pool to be applied to cover losses arising from Loan defaults.
